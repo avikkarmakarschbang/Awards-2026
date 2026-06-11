@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Awards Budget FY 2025-26 — Schbang</title>
+<title>Awards Budget &amp; Wins FY 2025-26 — Schbang</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Figtree:wght@300..900&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -16,436 +16,392 @@
     --muted: #78716C;
     --rule: #D6CFBF;
     --rule-soft: #E8E1D0;
-    --accent: #7A2230;        /* deep burgundy */
+    --accent: #7A2230;
     --accent-soft: #A64552;
-    --success: #2E5A3E;       /* forest green */
+    --success: #2E5A3E;
     --success-soft: #5B8168;
-    --warning: #B8741A;       /* amber */
+    --warning: #B8741A;
     --warning-soft: #D99C4E;
     --danger: #8B2C1D;
-    --gold: #A47E3B;
+    --gold: #C9A227;
+    --silver: #9A9A9A;
+    --bronze: #A36C3F;
+    --elephant: #2D5C8C;
+    --elephant-baby: #6B8FC1;
   }
   * { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body {
-    background: var(--bg);
-    color: var(--ink);
+    background: var(--bg); color: var(--ink);
     font-family: 'Figtree', ui-sans-serif, system-ui, sans-serif;
-    font-weight: 400;
-    line-height: 1.5;
+    font-weight: 400; line-height: 1.5;
     -webkit-font-smoothing: antialiased;
-    font-feature-settings: 'ss01', 'cv11';
+    font-feature-settings: 'ss01','cv11';
     background-image:
-      radial-gradient(circle at 20% 10%, rgba(122, 34, 48, 0.03) 0%, transparent 50%),
-      radial-gradient(circle at 80% 60%, rgba(46, 90, 62, 0.03) 0%, transparent 50%);
+      radial-gradient(circle at 20% 10%, rgba(122,34,48,0.03) 0%, transparent 50%),
+      radial-gradient(circle at 80% 60%, rgba(46,90,62,0.03) 0%, transparent 50%);
     background-attachment: fixed;
   }
-  .container { max-width: 1280px; margin: 0 auto; padding: 48px 40px; }
+  .container { max-width: 1320px; margin: 0 auto; padding: 48px 40px; }
   @media (max-width: 768px) { .container { padding: 32px 20px; } }
 
-  /* Typography */
   .display { font-family: 'Fraunces', Georgia, serif; font-weight: 400; letter-spacing: -0.02em; }
-  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-feature-settings: 'zero', 'ss01'; }
+  .mono { font-family: 'JetBrains Mono', ui-monospace, monospace; font-feature-settings: 'zero','ss01'; }
   .eyebrow {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    font-weight: 500;
-    letter-spacing: 0.15em;
-    text-transform: uppercase;
-    color: var(--accent);
+    font-family: 'JetBrains Mono', monospace; font-size: 11px; font-weight: 500;
+    letter-spacing: 0.15em; text-transform: uppercase; color: var(--accent);
   }
-
-  /* Header */
-  header {
-    border-bottom: 1px solid var(--rule);
-    padding-bottom: 48px;
-    margin-bottom: 56px;
-    position: relative;
-  }
+  header { border-bottom: 1px solid var(--rule); padding-bottom: 48px; margin-bottom: 56px; }
   .header-meta {
     display: flex; justify-content: space-between;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    color: var(--muted);
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
-    margin-bottom: 56px;
-    padding-bottom: 16px;
-    border-bottom: 1px solid var(--rule-soft);
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    color: var(--muted); text-transform: uppercase; letter-spacing: 0.1em;
+    margin-bottom: 56px; padding-bottom: 16px; border-bottom: 1px solid var(--rule-soft);
   }
   header h1 {
-    font-family: 'Fraunces', Georgia, serif;
-    font-weight: 300;
-    font-size: clamp(56px, 9vw, 120px);
-    line-height: 0.95;
-    letter-spacing: -0.04em;
-    margin-bottom: 24px;
+    font-family: 'Fraunces', Georgia, serif; font-weight: 300;
+    font-size: clamp(56px, 9vw, 120px); line-height: 0.95;
+    letter-spacing: -0.04em; margin-bottom: 24px;
   }
-  header h1 em {
-    font-style: italic;
-    font-weight: 400;
-    color: var(--accent);
-  }
+  header h1 em { font-style: italic; font-weight: 400; color: var(--accent); }
   .subhead {
-    font-family: 'Fraunces', Georgia, serif;
-    font-size: 22px;
-    font-weight: 300;
-    font-style: italic;
-    color: var(--ink-soft);
-    max-width: 680px;
-    line-height: 1.4;
+    font-family: 'Fraunces', Georgia, serif; font-size: 22px; font-weight: 300;
+    font-style: italic; color: var(--ink-soft); max-width: 720px; line-height: 1.4;
   }
   .scope-bar {
-    display: flex; flex-wrap: wrap; gap: 32px;
-    margin-top: 40px;
-    padding-top: 24px;
-    border-top: 1px solid var(--rule-soft);
+    display: flex; flex-wrap: wrap; gap: 32px; margin-top: 40px;
+    padding-top: 24px; border-top: 1px solid var(--rule-soft);
   }
   .scope-bar div { font-size: 13px; }
-  .scope-bar .label { font-family: 'JetBrains Mono', monospace; font-size: 10px; letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted); margin-bottom: 4px; display: block; }
-  .scope-bar .value { font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; color: var(--ink); }
+  .scope-bar .label {
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    margin-bottom: 4px; display: block;
+  }
+  .scope-bar .value {
+    font-family: 'JetBrains Mono', monospace; font-size: 13px;
+    font-weight: 500; color: var(--ink);
+  }
 
-  /* Sections */
   section { margin-bottom: 88px; }
   .section-header {
     display: flex; align-items: baseline; gap: 20px;
-    margin-bottom: 32px;
-    padding-bottom: 16px;
+    margin-bottom: 32px; padding-bottom: 16px;
     border-bottom: 2px solid var(--ink);
   }
   .section-number {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 12px;
-    font-weight: 500;
-    color: var(--accent);
-    letter-spacing: 0.1em;
+    font-family: 'JetBrains Mono', monospace; font-size: 12px;
+    font-weight: 500; color: var(--accent); letter-spacing: 0.1em;
   }
   .section-title {
-    font-family: 'Fraunces', Georgia, serif;
-    font-weight: 400;
-    font-size: clamp(28px, 4vw, 44px);
-    letter-spacing: -0.02em;
-    line-height: 1.1;
+    font-family: 'Fraunces', Georgia, serif; font-weight: 400;
+    font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.02em; line-height: 1.1;
   }
   .section-lede {
-    font-family: 'Fraunces', Georgia, serif;
-    font-size: 18px;
-    font-weight: 300;
-    font-style: italic;
-    color: var(--ink-soft);
-    max-width: 720px;
-    margin-bottom: 32px;
-    line-height: 1.5;
+    font-family: 'Fraunces', Georgia, serif; font-size: 18px;
+    font-weight: 300; font-style: italic; color: var(--ink-soft);
+    max-width: 760px; margin-bottom: 32px; line-height: 1.5;
   }
 
-  /* Stat cards */
   .stats-grid {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px;
-    background: var(--rule);
-    border: 1px solid var(--rule);
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 1px; background: var(--rule); border: 1px solid var(--rule);
   }
   @media (max-width: 900px) { .stats-grid { grid-template-columns: repeat(2, 1fr); } }
   @media (max-width: 500px) { .stats-grid { grid-template-columns: 1fr; } }
-  .stat {
-    background: var(--bg-card);
-    padding: 28px 24px;
-    position: relative;
-  }
+  .stat { background: var(--bg-card); padding: 28px 24px; }
   .stat-label {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--muted);
-    margin-bottom: 12px;
-    display: block;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    text-transform: uppercase; letter-spacing: 0.12em; color: var(--muted);
+    margin-bottom: 12px; display: block;
   }
   .stat-value {
-    font-family: 'Fraunces', Georgia, serif;
-    font-size: 42px;
-    font-weight: 400;
-    line-height: 1;
-    letter-spacing: -0.02em;
-    margin-bottom: 6px;
+    font-family: 'Fraunces', Georgia, serif; font-size: 42px; font-weight: 400;
+    line-height: 1; letter-spacing: -0.02em; margin-bottom: 6px;
   }
   .stat-value .unit { font-size: 22px; color: var(--muted); font-style: italic; margin-left: 2px; }
   .stat-sub {
-    font-size: 12px;
-    color: var(--ink-soft);
+    font-size: 12px; color: var(--ink-soft);
     font-family: 'JetBrains Mono', monospace;
   }
   .stat.accent .stat-value { color: var(--accent); }
   .stat.success .stat-value { color: var(--success); }
   .stat.warning .stat-value { color: var(--warning); }
+  .stat.gold .stat-value { color: var(--gold); }
 
   /* Budget gauge */
-  .budget-gauge {
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    padding: 40px;
-    margin-top: 24px;
-  }
+  .budget-gauge { background: var(--bg-card); border: 1px solid var(--rule); padding: 40px; margin-top: 24px; }
   @media (max-width: 600px) { .budget-gauge { padding: 24px; } }
   .gauge-track {
-    position: relative;
-    height: 56px;
-    background: #EBE3D0;
-    border: 1px solid var(--rule);
-    overflow: hidden;
+    position: relative; height: 56px; background: #EBE3D0;
+    border: 1px solid var(--rule); overflow: hidden;
   }
   .gauge-fill {
     position: absolute; top: 0; left: 0; height: 100%;
     background: linear-gradient(90deg, var(--accent) 0%, var(--accent-soft) 100%);
     display: flex; align-items: center; justify-content: flex-end;
-    padding-right: 16px;
-    color: #FBF7ED;
-    font-family: 'JetBrains Mono', monospace;
-    font-weight: 600;
-    font-size: 14px;
+    padding-right: 16px; color: #FBF7ED;
+    font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 14px;
   }
   .gauge-milestones {
-    display: flex; justify-content: space-between;
-    margin-top: 8px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    color: var(--muted);
-    letter-spacing: 0.05em;
+    display: flex; justify-content: space-between; margin-top: 8px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    color: var(--muted); letter-spacing: 0.05em;
   }
-  .split-bar {
-    display: flex; height: 40px; border: 1px solid var(--rule); margin: 24px 0 12px;
+  .split-bar { display: flex; height: 40px; border: 1px solid var(--rule); margin: 24px 0 12px; }
+  .split-sch {
+    background: var(--ink); color: var(--bg); display: flex; align-items: center;
+    padding: 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500;
   }
-  .split-sch { background: var(--ink); color: var(--bg); display: flex; align-items: center; padding: 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; }
-  .split-cli { background: var(--gold); color: var(--ink); display: flex; align-items: center; padding: 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500; }
-  .split-legend {
-    display: flex; gap: 32px; font-size: 13px; color: var(--ink-soft);
-    margin-top: 8px;
+  .split-cli {
+    background: var(--gold); color: var(--ink); display: flex; align-items: center;
+    padding: 0 16px; font-family: 'JetBrains Mono', monospace; font-size: 13px; font-weight: 500;
   }
-  .split-legend .mk { display: inline-block; width: 12px; height: 12px; margin-right: 8px; vertical-align: middle; }
 
   /* Tables */
   .data-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    font-size: 13px;
+    width: 100%; border-collapse: collapse; background: var(--bg-card);
+    border: 1px solid var(--rule); font-size: 13px;
   }
   .data-table th {
-    text-align: left;
-    padding: 14px 16px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    color: var(--muted);
-    border-bottom: 1px solid var(--rule);
-    background: #EFE7D4;
+    text-align: left; padding: 14px 16px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px; font-weight: 500;
+    letter-spacing: 0.1em; text-transform: uppercase; color: var(--muted);
+    border-bottom: 1px solid var(--rule); background: #EFE7D4;
   }
-  .data-table td {
-    padding: 14px 16px;
-    border-bottom: 1px solid var(--rule-soft);
-    vertical-align: top;
-  }
+  .data-table td { padding: 14px 16px; border-bottom: 1px solid var(--rule-soft); vertical-align: top; }
   .data-table tr:last-child td { border-bottom: none; }
-  .data-table tr:hover { background: rgba(122, 34, 48, 0.02); }
-  .data-table td.num { font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums; text-align: right; }
-  .data-table .bar-cell { min-width: 160px; }
-  .inline-bar {
-    height: 6px; background: #EBE3D0; position: relative;
+  .data-table tr:hover { background: rgba(122,34,48,0.02); }
+  .data-table td.num {
+    font-family: 'JetBrains Mono', monospace; font-variant-numeric: tabular-nums;
+    text-align: right;
   }
+  .inline-bar { height: 6px; background: #EBE3D0; position: relative; }
   .inline-bar-fill { position: absolute; left: 0; top: 0; height: 100%; background: var(--accent); }
   .inline-bar-fill.success { background: var(--success); }
   .inline-bar-fill.warning { background: var(--warning); }
+  .inline-bar-fill.gold { background: var(--gold); }
 
   /* Win/Loss bar */
-  .wl-stacked {
-    display: flex;
-    height: 64px;
-    border: 1px solid var(--rule);
-    background: var(--bg-card);
-  }
+  .wl-stacked { display: flex; height: 64px; border: 1px solid var(--rule); background: var(--bg-card); }
   .wl-seg {
     display: flex; align-items: center; justify-content: center;
-    font-family: 'JetBrains Mono', monospace;
-    font-weight: 600;
-    font-size: 14px;
-    position: relative;
+    font-family: 'JetBrains Mono', monospace; font-weight: 600; font-size: 14px;
   }
   .wl-seg:not(:last-child) { border-right: 1px solid var(--bg); }
   .wl-won { background: var(--success); color: var(--bg-card); }
   .wl-lost { background: var(--accent); color: var(--bg-card); }
   .wl-tba { background: var(--warning); color: var(--bg-card); }
   .wl-blank { background: var(--muted); color: var(--bg-card); }
-  .wl-legend {
-    display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px;
-    font-size: 12px;
-  }
+  .wl-legend { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 16px; font-size: 12px; }
   @media (max-width: 600px) { .wl-legend { grid-template-columns: repeat(2, 1fr); } }
   .wl-legend-item { padding: 12px; border: 1px solid var(--rule); background: var(--bg-card); }
   .wl-legend-item .mk { display: inline-block; width: 10px; height: 10px; margin-right: 8px; vertical-align: middle; }
-  .wl-legend-item .n { font-family: 'JetBrains Mono', monospace; font-size: 20px; font-weight: 600; display: block; margin-top: 6px; }
+  .wl-legend-item .n {
+    font-family: 'JetBrains Mono', monospace; font-size: 20px;
+    font-weight: 600; display: block; margin-top: 6px;
+  }
 
   /* Monthly chart */
-  .monthly-chart {
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    padding: 32px 24px 16px;
-    overflow-x: auto;
-  }
+  .monthly-chart { background: var(--bg-card); border: 1px solid var(--rule); padding: 32px 24px 16px; overflow-x: auto; }
   .bars-container {
     display: flex; align-items: flex-end; gap: 12px;
-    height: 260px;
-    padding-bottom: 32px;
-    position: relative;
-    min-width: 600px;
+    height: 260px; padding-bottom: 32px; position: relative; min-width: 600px;
   }
-  .bar-col { flex: 1; display: flex; flex-direction: column; align-items: center; position: relative; height: 100%; justify-content: flex-end; }
+  .bar-col {
+    flex: 1; display: flex; flex-direction: column; align-items: center;
+    position: relative; height: 100%; justify-content: flex-end;
+  }
   .bar {
     width: 100%;
     background: linear-gradient(180deg, var(--accent) 0%, var(--accent-soft) 100%);
-    position: relative;
-    transition: all 0.3s;
+    position: relative; transition: all 0.3s;
   }
-  .bar:hover { filter: brightness(1.1); }
   .bar-label {
-    position: absolute;
-    top: -24px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    color: var(--ink);
-    white-space: nowrap;
+    position: absolute; top: -24px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    color: var(--ink); white-space: nowrap;
   }
   .bar-month {
-    position: absolute;
-    bottom: -28px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    color: var(--muted);
-    letter-spacing: 0.05em;
+    position: absolute; bottom: -28px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    color: var(--muted); letter-spacing: 0.05em;
   }
-
-  /* Wins showcase */
-  .wins-grid {
-    display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
-    gap: 1px;
-    background: var(--rule);
-    border: 1px solid var(--rule);
-  }
-  .win-card {
-    background: var(--bg-card);
-    padding: 24px;
-    border-top: 3px solid var(--success);
-  }
-  .win-show { font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); letter-spacing: 0.08em; text-transform: uppercase; margin-bottom: 8px; }
-  .win-brand { font-family: 'Fraunces', Georgia, serif; font-size: 20px; font-weight: 400; margin-bottom: 12px; line-height: 1.2; }
-  .win-detail { font-size: 13px; color: var(--ink-soft); line-height: 1.5; margin-bottom: 16px; white-space: pre-line; }
-  .win-meta { display: flex; justify-content: space-between; padding-top: 12px; border-top: 1px solid var(--rule-soft); font-family: 'JetBrains Mono', monospace; font-size: 11px; color: var(--muted); }
-  .win-meta .qty { color: var(--success); font-weight: 600; }
 
   /* Insights */
   .insight {
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    border-left: 4px solid var(--accent);
-    padding: 24px 28px;
-    margin-bottom: 16px;
+    background: var(--bg-card); border: 1px solid var(--rule);
+    border-left: 4px solid var(--accent); padding: 24px 28px; margin-bottom: 16px;
   }
   .insight.green { border-left-color: var(--success); }
   .insight.amber { border-left-color: var(--warning); }
+  .insight.gold { border-left-color: var(--gold); }
   .insight-title {
-    font-family: 'Fraunces', Georgia, serif;
-    font-size: 22px;
-    font-weight: 500;
-    margin-bottom: 10px;
-    line-height: 1.2;
-    letter-spacing: -0.01em;
+    font-family: 'Fraunces', Georgia, serif; font-size: 22px; font-weight: 500;
+    margin-bottom: 10px; line-height: 1.2; letter-spacing: -0.01em;
   }
   .insight-body { font-size: 14px; line-height: 1.6; color: var(--ink-soft); }
   .insight-body strong { color: var(--ink); font-weight: 600; }
 
-  /* Two col layout */
   .two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 32px; }
   @media (max-width: 900px) { .two-col { grid-template-columns: 1fr; } }
 
-  /* Footer */
-  footer {
-    margin-top: 80px;
-    padding-top: 32px;
-    border-top: 1px solid var(--rule);
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 11px;
-    color: var(--muted);
-    line-height: 1.6;
+  /* Callout metric */
+  .callout-metric {
+    display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
+    padding: 32px; background: var(--bg-card); border: 1px solid var(--rule);
   }
-  footer .logo {
-    font-family: 'Fraunces', Georgia, serif;
-    font-size: 24px;
-    font-style: italic;
-    color: var(--ink);
+  @media (max-width: 700px) { .callout-metric { grid-template-columns: 1fr; } }
+  .callout-metric > div { padding: 16px 0; }
+  .callout-metric .big-n {
+    font-family: 'Fraunces', Georgia, serif; font-size: 72px;
+    font-weight: 300; line-height: 1; letter-spacing: -0.03em;
+  }
+  .callout-metric .big-n.win { color: var(--success); }
+  .callout-metric .big-n.cat { color: var(--warning); }
+  .callout-metric .label {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted);
     margin-bottom: 12px;
-    display: block;
+  }
+  .callout-metric .desc {
+    font-family: 'Fraunces', Georgia, serif; font-style: italic;
+    font-size: 15px; color: var(--ink-soft); margin-top: 12px; line-height: 1.4;
   }
 
-  /* TOC */
-  .toc {
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-    padding: 24px;
-    margin-bottom: 56px;
+  /* Awards Won showcase */
+  .medal-summary {
+    display: grid; grid-template-columns: repeat(7, 1fr); gap: 1px;
+    background: var(--rule); border: 1px solid var(--rule); margin-bottom: 32px;
   }
+  @media (max-width: 900px) { .medal-summary { grid-template-columns: repeat(4, 1fr); } }
+  @media (max-width: 500px) { .medal-summary { grid-template-columns: repeat(2, 1fr); } }
+  .medal-card {
+    background: var(--bg-card); padding: 20px; text-align: center;
+    border-top: 3px solid var(--muted);
+  }
+  .medal-card.gold { border-top-color: var(--gold); }
+  .medal-card.silver { border-top-color: var(--silver); }
+  .medal-card.bronze { border-top-color: var(--bronze); }
+  .medal-card.elephant { border-top-color: var(--elephant); }
+  .medal-card.baby-elephant { border-top-color: var(--elephant-baby); }
+  .medal-card.merit { border-top-color: var(--warning); }
+  .medal-card .n {
+    font-family: 'Fraunces', Georgia, serif; font-size: 44px;
+    font-weight: 400; line-height: 1; letter-spacing: -0.02em;
+  }
+  .medal-card .lbl {
+    font-family: 'JetBrains Mono', monospace; font-size: 9px;
+    text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--muted); margin-top: 10px; display: block;
+  }
+
+  /* Month group for wins */
+  .month-group { margin-bottom: 56px; }
+  .month-header {
+    display: flex; align-items: baseline; gap: 16px;
+    padding-bottom: 12px; margin-bottom: 20px;
+    border-bottom: 1px solid var(--rule);
+  }
+  .month-name {
+    font-family: 'Fraunces', Georgia, serif; font-style: italic;
+    font-size: 28px; font-weight: 400; color: var(--ink);
+  }
+  .month-count {
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    color: var(--muted); letter-spacing: 0.08em;
+  }
+  .wins-list {
+    display: grid; grid-template-columns: repeat(auto-fill, minmax(340px, 1fr));
+    gap: 1px; background: var(--rule); border: 1px solid var(--rule);
+  }
+  .win-tile {
+    background: var(--bg-card); padding: 20px 22px;
+    border-left: 3px solid var(--muted);
+    display: flex; flex-direction: column; gap: 8px;
+  }
+  .win-tile.gold { border-left-color: var(--gold); }
+  .win-tile.silver { border-left-color: var(--silver); }
+  .win-tile.bronze { border-left-color: var(--bronze); }
+  .win-tile.elephant { border-left-color: var(--elephant); }
+  .win-tile.baby-elephant { border-left-color: var(--elephant-baby); }
+  .win-tile.merit { border-left-color: var(--warning); }
+  .win-tile .show {
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    color: var(--muted); letter-spacing: 0.08em;
+    text-transform: uppercase; line-height: 1.4;
+  }
+  .win-tile .brand {
+    font-family: 'Fraunces', Georgia, serif; font-size: 18px;
+    font-weight: 500; line-height: 1.2; color: var(--ink);
+  }
+  .win-tile .campaign {
+    font-size: 13px; color: var(--ink-soft); font-style: italic;
+    font-family: 'Fraunces', Georgia, serif;
+  }
+  .win-tile .category {
+    font-size: 12px; color: var(--ink-soft); line-height: 1.4; padding-top: 4px;
+  }
+  .win-tile .footer {
+    margin-top: auto; padding-top: 10px; border-top: 1px solid var(--rule-soft);
+    display: flex; justify-content: space-between; align-items: center;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+  }
+  .medal-badge {
+    display: inline-block; padding: 3px 10px; font-weight: 600;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    letter-spacing: 0.08em;
+  }
+  .medal-badge.gold { background: var(--gold); color: white; }
+  .medal-badge.silver { background: var(--silver); color: white; }
+  .medal-badge.bronze { background: var(--bronze); color: white; }
+  .medal-badge.elephant { background: var(--elephant); color: white; }
+  .medal-badge.baby-elephant { background: var(--elephant-baby); color: white; }
+  .medal-badge.merit { background: var(--warning); color: white; }
+  .medal-badge.unspecified { background: var(--muted); color: white; }
+
+  /* TOC */
+  .toc { background: var(--bg-card); border: 1px solid var(--rule); padding: 24px; margin-bottom: 56px; }
   .toc-title {
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    text-transform: uppercase;
-    letter-spacing: 0.12em;
-    color: var(--muted);
-    margin-bottom: 16px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    text-transform: uppercase; letter-spacing: 0.12em;
+    color: var(--muted); margin-bottom: 16px;
   }
   .toc-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
   @media (max-width: 700px) { .toc-grid { grid-template-columns: 1fr; } }
-  .toc-link { display: flex; gap: 12px; padding: 8px 0; font-size: 13px; color: var(--ink); text-decoration: none; border-bottom: 1px solid transparent; transition: all 0.2s; }
+  .toc-link {
+    display: flex; gap: 12px; padding: 8px 0; font-size: 13px;
+    color: var(--ink); text-decoration: none;
+    border-bottom: 1px solid transparent; transition: all 0.2s;
+  }
   .toc-link:hover { color: var(--accent); border-bottom-color: var(--accent); }
-  .toc-link .tn { font-family: 'JetBrains Mono', monospace; font-size: 10px; color: var(--muted); min-width: 24px; padding-top: 2px; }
+  .toc-link .tn {
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    color: var(--muted); min-width: 24px; padding-top: 2px;
+  }
 
-  /* Badge */
   .badge {
-    display: inline-block;
-    padding: 3px 8px;
-    font-family: 'JetBrains Mono', monospace;
-    font-size: 10px;
-    font-weight: 500;
-    letter-spacing: 0.05em;
-    text-transform: uppercase;
+    display: inline-block; padding: 3px 8px;
+    font-family: 'JetBrains Mono', monospace; font-size: 10px;
+    font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;
   }
   .badge-won { background: var(--success); color: var(--bg-card); }
   .badge-lost { background: var(--accent); color: var(--bg-card); }
   .badge-tba { background: var(--warning); color: var(--bg-card); }
-  .badge-blank { background: var(--muted); color: var(--bg-card); }
 
-  /* Metric callout */
-  .callout-metric {
-    display: grid; grid-template-columns: 1fr 1fr; gap: 24px;
-    padding: 32px;
-    background: var(--bg-card);
-    border: 1px solid var(--rule);
-  }
-  @media (max-width: 700px) { .callout-metric { grid-template-columns: 1fr; } }
-  .callout-metric > div { padding: 16px 0; }
-  .callout-metric .big-n { font-family: 'Fraunces', Georgia, serif; font-size: 72px; font-weight: 300; line-height: 1; letter-spacing: -0.03em; }
-  .callout-metric .big-n.win { color: var(--success); }
-  .callout-metric .big-n.cat { color: var(--warning); }
-  .callout-metric .label { font-family: 'JetBrains Mono', monospace; font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--muted); margin-bottom: 12px; }
-  .callout-metric .desc { font-family: 'Fraunces', Georgia, serif; font-style: italic; font-size: 15px; color: var(--ink-soft); margin-top: 12px; line-height: 1.4; }
-
-  /* Ornament */
   .ornament { text-align: center; color: var(--rule); margin: 48px 0; font-size: 20px; letter-spacing: 16px; }
 
-  @media print {
-    body { background: white; }
-    .container { padding: 20px; }
-    section { page-break-inside: avoid; }
+  footer {
+    margin-top: 80px; padding-top: 32px; border-top: 1px solid var(--rule);
+    font-family: 'JetBrains Mono', monospace; font-size: 11px;
+    color: var(--muted); line-height: 1.6;
   }
+  footer .logo {
+    font-family: 'Fraunces', Georgia, serif; font-size: 24px;
+    font-style: italic; color: var(--ink); margin-bottom: 12px; display: block;
+  }
+
+  @media print { body { background: white; } .container { padding: 20px; } section { page-break-inside: avoid; } }
 </style>
 </head>
 <body>
@@ -453,18 +409,18 @@
 
 <header>
   <div class="header-meta">
-    <span>Schbang · Internal Report</span>
-    <span>Prepared 21 April 2026</span>
+    <span>Schbang · Internal Report · v2</span>
+    <span>Updated 11 June 2026</span>
   </div>
-  <div class="eyebrow">Awards &amp; Recognition Budget</div>
+  <div class="eyebrow">Awards &amp; Recognition · Budget &amp; Performance</div>
   <div style="margin-top:12px;"></div>
-  <h1 class="display">FY <em>2025&ndash;26</em><br>Budget Analysis</h1>
-  <p class="subhead">A full accounting of entries, spend, wins, and pipeline across 76 award-show campaigns — filtered by Proforma Invoice date within the financial year.</p>
+  <h1 class="display">FY <em>2025&ndash;26</em><br>Awards Report</h1>
+  <p class="subhead">Combined financial and editorial view: 99 budgeted entries, 85 awards captured in Peoplebox, all reconciled to the ₹90L envelope.</p>
   <div class="scope-bar">
-    <div><span class="label">Filter</span><span class="value">Proforma in 01-Apr-2025 → 31-Mar-2026</span></div>
-    <div><span class="label">Campaigns</span><span class="value">76 included · 18 excluded</span></div>
+    <div><span class="label">FY Filter</span><span class="value">Proforma 01-Apr-25 → 31-Mar-26</span></div>
+    <div><span class="label">Budget Campaigns</span><span class="value">99 in / 41 out</span></div>
+    <div><span class="label">Total Awards Won</span><span class="value">85 (per Peoplebox)</span></div>
     <div><span class="label">Total Budget</span><span class="value">₹90,00,000.00</span></div>
-    <div><span class="label">Data Source</span><span class="value">Awards_Expense_2025-2026_Long_Term_budget.csv</span></div>
   </div>
 </header>
 
@@ -476,76 +432,76 @@
     <a class="toc-link" href="#s2"><span class="tn">02</span><span>Budget Utilization</span></a>
     <a class="toc-link" href="#s3"><span class="tn">03</span><span>Win Performance</span></a>
     <a class="toc-link" href="#s4"><span class="tn">04</span><span>Funding Split</span></a>
-    <a class="toc-link" href="#s5"><span class="tn">05</span><span>Monthly Trend</span></a>
+    <a class="toc-link" href="#s5"><span class="tn">05</span><span>Monthly Spend Trend</span></a>
     <a class="toc-link" href="#s6"><span class="tn">06</span><span>Spend by Award Show</span></a>
     <a class="toc-link" href="#s7"><span class="tn">07</span><span>Spend by Client</span></a>
-    <a class="toc-link" href="#s8"><span class="tn">08</span><span>Awards Won</span></a>
-    <a class="toc-link" href="#s9"><span class="tn">09</span><span>Cost Efficiency</span></a>
-    <a class="toc-link" href="#s10"><span class="tn">10</span><span>Payment Status</span></a>
-    <a class="toc-link" href="#s11"><span class="tn">11</span><span>Excluded Rows</span></a>
-    <a class="toc-link" href="#s12"><span class="tn">12</span><span>Observations</span></a>
+    <a class="toc-link" href="#s8"><span class="tn">08</span><span>Awards Showcase (85 wins)</span></a>
+    <a class="toc-link" href="#s9"><span class="tn">09</span><span>Wins by Brand</span></a>
+    <a class="toc-link" href="#s10"><span class="tn">10</span><span>Cost Efficiency</span></a>
+    <a class="toc-link" href="#s11"><span class="tn">11</span><span>Payment Status</span></a>
+    <a class="toc-link" href="#s12"><span class="tn">12</span><span>Excluded Rows</span></a>
+    <a class="toc-link" href="#s13"><span class="tn">13</span><span>Observations</span></a>
   </div>
 </div>
 
 
 <section id="s1">
-  <div class="section-header">
-    <div class="section-number">01</div>
-    <h2 class="section-title display">Executive Summary</h2>
-  </div>
-  <p class="section-lede">At 43% budget utilisation with five months remaining of useful activity before the financial year closed, the year ends under budget by ₹51.69L &mdash; but the real story is in the 25 TBA campaigns whose results will reshape the win rate.</p>
+  <div class="section-header"><div class="section-number">01</div><h2 class="section-title display">Executive Summary</h2></div>
+  <p class="section-lede">Budget utilisation closed at 48.1% with ₹46.67L unspent. Schbang earned <strong>85 awards</strong> across 28 shows during the period — 22 Gold, 13 Silver, 18 Bronze, plus Kyoorius elephant statuettes and merit certificates.</p>
 
   <div class="stats-grid">
     <div class="stat">
-      <span class="stat-label">Total Spend</span>
-      <div class="stat-value">₹38.31<span class="unit">L</span></div>
-      <div class="stat-sub">of ₹90.00L budgeted</div>
+      <span class="stat-label">FY25-26 Spend</span>
+      <div class="stat-value">₹43.33<span class="unit">L</span></div>
+      <div class="stat-sub">of ₹90.00L budget</div>
     </div>
     <div class="stat accent">
       <span class="stat-label">Utilization</span>
-      <div class="stat-value">42.6<span class="unit">%</span></div>
-      <div class="stat-sub">₹51.69L balance remaining</div>
+      <div class="stat-value">48.1<span class="unit">%</span></div>
+      <div class="stat-sub">₹46.67L balance</div>
+    </div>
+    <div class="stat gold">
+      <span class="stat-label">Awards Won</span>
+      <div class="stat-value">85</div>
+      <div class="stat-sub">22G · 13S · 18B · 8 Elephants</div>
     </div>
     <div class="stat success">
       <span class="stat-label">Campaign Win Rate</span>
-      <div class="stat-value">41.0<span class="unit">%</span></div>
-      <div class="stat-sub">16 won · 23 lost · 25 TBA</div>
+      <div class="stat-value">34.0<span class="unit">%</span></div>
+      <div class="stat-sub">17W / 33L · 32 TBA</div>
     </div>
-    <div class="stat warning">
-      <span class="stat-label">Awards Won</span>
-      <div class="stat-value">30</div>
-      <div class="stat-sub">across 175 category entries</div>
+  </div>
+
+  <div class="insight" style="margin-top:24px;">
+    <div class="insight-title">Two distinct lenses on the same year</div>
+    <div class="insight-body">
+      <strong>Budget sheet view</strong> (financial): 99 campaigns paid for via Proforma during FY25-26, generating 17 winning entries (out of 50 decided) yielding 27 individual category wins. ₹43.33L spent, ₹13.83L still in TBA pipeline.<br><br>
+      <strong>Peoplebox view</strong> (editorial/recognition): 85 awards captured across 12 months. 64 announced in FY25-26 (some from FY24-25 submissions like ABBY 2025 and Kyoorius 2025 which were paid earlier); 21 announced in Apr-May 2026 — these are mostly the TBA pipeline resolving (Adgully DIGIXX 2026 alone delivered 10 wins). The two lenses don't perfectly overlap because awards announcement cycles span fiscal years.
     </div>
   </div>
 </section>
 
 
 <section id="s2">
-  <div class="section-header">
-    <div class="section-number">02</div>
-    <h2 class="section-title display">Budget Utilization</h2>
-  </div>
-  <p class="section-lede">The ₹90L envelope covers combined Schbang and Client spend. Utilisation sits at 42.6%, meaning ₹51.69L remains unallocated.</p>
+  <div class="section-header"><div class="section-number">02</div><h2 class="section-title display">Budget Utilization</h2></div>
+  <p class="section-lede">₹43.33L of the ₹90L envelope committed against FY25-26 proforma invoices. Note: the sheet's top-line total of ₹57.73L includes ₹11.33L of FY26-27 entries (April 2026+ proforma) which are excluded here.</p>
 
   <div class="budget-gauge">
-    <div style="display:flex; justify-content:space-between; margin-bottom: 16px; font-family: 'JetBrains Mono', monospace; font-size: 12px; color: var(--muted); letter-spacing:0.08em; text-transform:uppercase;">
-      <span>Spent: ₹38,30,620</span>
-      <span>Balance: ₹51,69,380</span>
+    <div style="display:flex; justify-content:space-between; margin-bottom:16px;
+                font-family:'JetBrains Mono',monospace; font-size:12px;
+                color:var(--muted); letter-spacing:0.08em; text-transform:uppercase;">
+      <span>Spent: ₹43,33,384</span>
+      <span>Balance: ₹46,66,616</span>
     </div>
-    <div class="gauge-track">
-      <div class="gauge-fill" style="width:42.56%;">
-        42.6%
-      </div>
-    </div>
+    <div class="gauge-track"><div class="gauge-fill" style="width:48.15%;">48.1%</div></div>
     <div class="gauge-milestones">
       <span>₹0</span><span>₹22.5L</span><span>₹45L</span><span>₹67.5L</span><span>₹90L</span>
     </div>
-
-    <div style="margin-top: 36px;">
+    <div style="margin-top:36px;">
       <div class="eyebrow" style="color:var(--muted); margin-bottom:10px;">Spend Composition</div>
       <div class="split-bar">
-        <div class="split-sch" style="flex: 63.13;">SCHBANG · ₹24,18,441 · 63.1%</div>
-        <div class="split-cli" style="flex: 36.87;">CLIENT · ₹14,12,179 · 36.9%</div>
+        <div class="split-sch" style="flex:65.41;">SCHBANG · ₹28,34,599 · 65.4%</div>
+        <div class="split-cli" style="flex:34.59;">CLIENT · ₹14,98,785 · 34.6%</div>
       </div>
     </div>
   </div>
@@ -553,69 +509,63 @@
 
 
 <section id="s3">
-  <div class="section-header">
-    <div class="section-number">03</div>
-    <h2 class="section-title display">Win Performance</h2>
-  </div>
-  <p class="section-lede">Two metrics, two stories. Campaign-level wins show how often a submission converts; category-level wins count individual awards taken home. Both exclude 25 pending results.</p>
+  <div class="section-header"><div class="section-number">03</div><h2 class="section-title display">Win Performance</h2></div>
+  <p class="section-lede">Two metrics measured against budgeted entries (Peoplebox shows total recognition including older submissions — see Section 8). Campaign rate excludes 32 pipeline campaigns whose results landed in Apr-May 2026.</p>
 
   <div class="callout-metric">
     <div>
       <div class="label">Campaign Win Rate</div>
-      <div class="big-n win display">41.0<span style="font-size:36px;color:var(--muted);">%</span></div>
-      <div class="desc">16 of 39 decided campaigns won at least one award. Excludes 25 TBA and 12 administrative rows.</div>
+      <div class="big-n win display">34.0<span style="font-size:36px;color:var(--muted);">%</span></div>
+      <div class="desc">17 of 50 decided campaigns won at least one award. Excludes 32 TBA + 17 admin/travel rows.</div>
     </div>
     <div>
       <div class="label">Category Conversion</div>
-      <div class="big-n cat display">17.1<span style="font-size:36px;color:var(--muted);">%</span></div>
-      <div class="desc">30 individual awards claimed from 175 category entries submitted across all shows.</div>
+      <div class="big-n cat display">12.3<span style="font-size:36px;color:var(--muted);">%</span></div>
+      <div class="desc">27 individual category wins from 220 category entries submitted in FY25-26 budget rows.</div>
     </div>
   </div>
 
   <div style="margin-top:32px;">
-    <div class="eyebrow" style="color:var(--muted); margin-bottom:12px;">Outcome distribution · 76 rows</div>
+    <div class="eyebrow" style="color:var(--muted); margin-bottom:12px;">Outcome distribution · 99 campaigns</div>
     <div class="wl-stacked">
-      <div class="wl-seg wl-won" style="flex:16;">16</div>
-      <div class="wl-seg wl-lost" style="flex:23;">23</div>
-      <div class="wl-seg wl-tba" style="flex:25;">25</div>
-      <div class="wl-seg wl-blank" style="flex:12;">12</div>
+      <div class="wl-seg wl-won" style="flex:17;">17</div>
+      <div class="wl-seg wl-lost" style="flex:33;">33</div>
+      <div class="wl-seg wl-tba" style="flex:32;">32</div>
+      <div class="wl-seg wl-blank" style="flex:17;">17</div>
     </div>
     <div class="wl-legend">
-      <div class="wl-legend-item"><span class="mk" style="background:var(--success);"></span><span>Won</span><span class="n">16 · 21.1%</span></div>
-      <div class="wl-legend-item"><span class="mk" style="background:var(--accent);"></span><span>Lost</span><span class="n">23 · 30.3%</span></div>
-      <div class="wl-legend-item"><span class="mk" style="background:var(--warning);"></span><span>TBA</span><span class="n">25 · 32.9%</span></div>
-      <div class="wl-legend-item"><span class="mk" style="background:var(--muted);"></span><span>Admin/Travel</span><span class="n">12 · 15.8%</span></div>
+      <div class="wl-legend-item"><span class="mk" style="background:var(--success);"></span><span>Won</span><span class="n">17 · 17.2%</span></div>
+      <div class="wl-legend-item"><span class="mk" style="background:var(--accent);"></span><span>Lost</span><span class="n">33 · 33.3%</span></div>
+      <div class="wl-legend-item"><span class="mk" style="background:var(--warning);"></span><span>TBA</span><span class="n">32 · 32.3%</span></div>
+      <div class="wl-legend-item"><span class="mk" style="background:var(--muted);"></span><span>Admin/Travel</span><span class="n">17 · 17.2%</span></div>
     </div>
   </div>
 
-  <div class="insight amber" style="margin-top: 24px;">
-    <div class="insight-title">Pipeline: ₹12.29L invested, results pending</div>
-    <div class="insight-body">25 campaigns with ₹12,28,718 of committed spend are awaiting outcomes. Most are Feb–Mar 2026 submissions (SAMMIE, Good Ad Matters, Gerety, ABBYs, Cairns Crocodiles, IDMA, ET Sharks, ET Trendies, ET Brand Disruption). When these settle, the current 41% campaign win rate will either hold or shift materially.</div>
+  <div class="insight amber" style="margin-top:24px;">
+    <div class="insight-title">Pipeline: ₹13.83L invested, 32 campaigns still pending</div>
+    <div class="insight-body">Most Feb–Mar 2026 submissions (SAMMIE, Good Ad Matters, ABBYs, Gerety, Kyoorius 2026, ET Sharks, MOM MOMMYs, IDMA, ET Brand Disruption, Cairns Crocodiles) are still awaiting results. Peoplebox already captures some early returns from this pipeline announced in Apr-May 2026 — including the 10 Adgully DIGIXX wins and Effie India 2025 medals. Budget-sheet win rate will improve materially as remaining results land.</div>
   </div>
 </section>
 
 
 <section id="s4">
-  <div class="section-header">
-    <div class="section-number">04</div>
-    <h2 class="section-title display">Funding Split</h2>
-  </div>
-  <p class="section-lede">Schbang covers 63.1% of total award spend, absorbing travel, internal-team entries (30u30, 40u40), and the significant Design Yatra travel bill. Clients fund roughly 37%, concentrated in brand-specific entries.</p>
+  <div class="section-header"><div class="section-number">04</div><h2 class="section-title display">Funding Split</h2></div>
+  <p class="section-lede">Schbang absorbs 65.4% of award spend, mostly across travel, talent recognition, craft entries, and bulk campaign-work submissions. Clients fund the remaining 34.6% — concentrated in brand-specific category entries.</p>
 
   <div class="two-col">
     <div>
-      <div class="eyebrow" style="margin-bottom:12px; color:var(--ink-soft);">Schbang-funded · ₹24.18L</div>
+      <div class="eyebrow" style="margin-bottom:12px; color:var(--ink-soft);">Schbang-funded · ₹28.35L</div>
       <div class="insight" style="border-left-color: var(--ink);">
         <div class="insight-body">
-          <strong>Design Yatra Travel Costs — ₹4.86L</strong> is the single largest Schbang-absorbed item. Schbang-funded spend falls into three buckets: <strong>people/talent recognition</strong> (Social Samosa 30u30 / 40u40, Agency Reporter 40u40, Cairns & Hatchlings, Young Lions) — defensible as employer-brand investment; <strong>craft awards</strong> (Kyoorius Design Awards Combined, Kyoorius Design Yatra Happydent/Skybags) — legitimate agency-craft showcase; and <strong>campaign-work bulk entries</strong> (SAMMIE 2026 master ₹4.60L for 30 entries, Fevicol MR Case Study ₹94K) — these are client-campaign submissions currently absorbed by Schbang and are the most questionable from a cost-allocation standpoint.
+          <strong>Design Yatra Travel — ₹4.86L</strong> remains the largest Schbang-absorbed line. Schbang spend falls into four buckets: <strong>(a) people/talent recognition</strong> (Social Samosa 30u30/40u40, Agency Reporter, Cairns &amp; Hatchlings, Young Lions); <strong>(b) craft &amp; design</strong> (Kyoorius Design Awards, Design Yatra); <strong>(c) travel</strong>; <strong>(d) campaign-work bulk entries</strong> (SAMMIE 2026 master ₹4.60L, Fevicol MR Case Study, Cairns Crocodiles Britannia Treat) — bucket (d) ≈₹6L is the candidate for client recharge in next year's planning.
         </div>
       </div>
     </div>
     <div>
-      <div class="eyebrow" style="margin-bottom:12px; color:var(--ink-soft);">Client-funded · ₹14.12L</div>
+      <div class="eyebrow" style="margin-bottom:12px; color:var(--ink-soft);">Client-funded · ₹14.99L</div>
       <div class="insight" style="border-left-color: var(--gold);">
         <div class="insight-body">
-          Top client-funded spenders: <strong>NMACC (₹2.20L)</strong>, <strong>Britannia Croissant (₹1.04L)</strong>, <strong>Bajaj Consumer Care (₹90K)</strong>, <strong>Enamor (₹1.00L)</strong>, <strong>Fevicol (₹94K)</strong>. Britannia Mahakumbh (50-50) and Britannia Bourbon were fully client-funded — Schbang entered but did not pay. McCain and Mahindra Rise split entries 50-50.
+          Top client-funded campaigns: <strong>NMACC (Maddies/POTO)</strong>, <strong>Britannia Croissant Effie 2025</strong>, <strong>Mahindra Rise SheIsOnTheRise</strong>, <strong>Dr. Fixit</strong>, <strong>Enamor Bodysync</strong>. Britannia Mahakumbh (50-50) and Britannia Bourbon — entered fully from the client end, Schbang carries no cost but credit for the work. McCain and several other entries split entries 50-50.
         </div>
       </div>
     </div>
@@ -624,18 +574,14 @@
 
 
 <section id="s5">
-  <div class="section-header">
-    <div class="section-number">05</div>
-    <h2 class="section-title display">Monthly Spend Trend</h2>
-  </div>
-  <p class="section-lede">Spend is heavily back-loaded: Feb and Mar 2026 together account for ₹16.80L — roughly 44% of the year's total — as agencies rush entries before FY-end show deadlines.</p>
+  <div class="section-header"><div class="section-number">05</div><h2 class="section-title display">Monthly Spend Trend</h2></div>
+  <p class="section-lede">Spend is heavily Q4-loaded: Jan–Mar 2026 absorbed ₹22.28L (~51% of the year) as agencies push entries before FY-end deadlines.</p>
 
   <div class="monthly-chart">
-    <div style="margin-bottom:20px; font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--muted); letter-spacing:0.08em; text-transform:uppercase;">Proforma or Tax Invoice Date · ₹ per month</div>
-    <div class="bars-container">
-      <div class="bar-col">
-      <div class="bar" style="height:0.0%;">
-        
+    <div style="margin-bottom:20px; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted); letter-spacing:0.08em; text-transform:uppercase;">Spend by Month · Proforma or Tax Invoice Date</div>
+    <div class="bars-container"><div class="bar-col">
+      <div class="bar" style="height:1.7%;">
+        <div class='bar-label'>₹0.2L</div>
       </div>
       <div class="bar-month">Apr 25</div>
     </div><div class="bar-col">
@@ -649,192 +595,183 @@
       </div>
       <div class="bar-month">Jun 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:1.2%;">
+      <div class="bar" style="height:0.8%;">
         <div class='bar-label'>₹0.1L</div>
       </div>
       <div class="bar-month">Jul 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:27.2%;">
+      <div class="bar" style="height:18.6%;">
         <div class='bar-label'>₹2.4L</div>
       </div>
       <div class="bar-month">Aug 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:22.1%;">
+      <div class="bar" style="height:15.1%;">
         <div class='bar-label'>₹2.0L</div>
       </div>
       <div class="bar-month">Sep 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:57.5%;">
+      <div class="bar" style="height:39.2%;">
         <div class='bar-label'>₹5.1L</div>
       </div>
       <div class="bar-month">Oct 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:28.0%;">
+      <div class="bar" style="height:19.1%;">
         <div class='bar-label'>₹2.5L</div>
       </div>
       <div class="bar-month">Nov 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:3.7%;">
+      <div class="bar" style="height:2.5%;">
         <div class='bar-label'>₹0.3L</div>
       </div>
       <div class="bar-month">Dec 25</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:17.9%;">
+      <div class="bar" style="height:12.2%;">
         <div class='bar-label'>₹1.6L</div>
       </div>
       <div class="bar-month">Jan 26</div>
     </div><div class="bar-col">
-      <div class="bar" style="height:90.0%;">
-        <div class='bar-label'>₹8.0L</div>
+      <div class="bar" style="height:59.4%;">
+        <div class='bar-label'>₹7.7L</div>
       </div>
       <div class="bar-month">Feb 26</div>
     </div><div class="bar-col">
       <div class="bar" style="height:100.0%;">
-        <div class='bar-label'>₹8.8L</div>
+        <div class='bar-label'>₹13.0L</div>
       </div>
       <div class="bar-month">Mar 26</div>
-    </div>
-    </div>
-    <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--rule-soft); display:flex; justify-content:space-between; font-family:'JetBrains Mono', monospace; font-size:11px; color:var(--muted);">
-      <span>No-date rows (individual / travel / reimbursement): ₹7,56,447 · 15 campaigns</span>
-      <span>Peak month: Mar 2026 · ₹8.84L</span>
+    </div></div>
+    <div style="margin-top:20px; padding-top:16px; border-top:1px solid var(--rule-soft); display:flex; justify-content:space-between; flex-wrap:wrap; gap:16px; font-family:'JetBrains Mono',monospace; font-size:11px; color:var(--muted);">
+      <span>No-date rows (travel / reimbursements): ₹8,46,243 · 18 campaigns</span>
+      <span>Peak month: Mar 26 · ₹12.98L</span>
     </div>
   </div>
 </section>
 
 
 <section id="s6">
-  <div class="section-header">
-    <div class="section-number">06</div>
-    <h2 class="section-title display">Spend by Award Show</h2>
-  </div>
-  <p class="section-lede">Top 12 shows by FY spend. Adgully DIGIXX delivered the strongest ROI — 10 wins on 18 entries at ₹3.54L. SAMMIE 2026 and Design Yatra are the largest uncertain bets still in play.</p>
+  <div class="section-header"><div class="section-number">06</div><h2 class="section-title display">Spend by Award Show</h2></div>
+  <p class="section-lede">Top 12 shows by FY25-26 spend (budget-sheet view). Some shows like SAMMIE 2026 and MOM MOMMYs 2025 have heavy spend with all-TBA results — major reveals still coming.</p>
 
   <table class="data-table">
-    <thead>
-      <tr>
-        <th>Award Show</th>
-        <th class="num">Spend</th>
-        <th class="num">Camps</th>
-        <th class="num">Won/Sub</th>
-        <th class="num">Result Split</th>
-        <th style="text-align:left;">Relative</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
+    <thead><tr>
+      <th>Award Show</th><th class="num">Spend</th><th class="num">Camps</th>
+      <th class="num">Won/Sub</th><th class="num">Result Split</th><th style="text-align:left;">Relative</th>
+    </tr></thead>
+    <tbody><tr>
       <td><strong>Social Samosa SAMMIE Awards 2026</strong></td>
-      <td class="num">₹5,06,181</td>
-      <td class="num">4</td>
-      <td class="num">0/33</td>
-      <td class="num" style="color:var(--muted);">0W/0L/4T</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:100.0%;"></div></div></td>
+      <td class="num">₹9,20,330</td>
+      <td class="num">22</td>
+      <td class="num">0/60</td>
+      <td class="num" style="color:var(--muted);">0W/0L/22T</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:100.0%;"></div></div></td>
     </tr><tr>
       <td><strong>Design Yatra Travel Costs</strong></td>
       <td class="num">₹4,85,775</td>
       <td class="num">1</td>
       <td class="num">—</td>
       <td class="num" style="color:var(--muted);">0W/0L</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill " style="width:96.0%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill " style="width:52.8%;"></div></div></td>
     </tr><tr>
       <td><strong>Adgully DIGIXX 2026</strong></td>
       <td class="num">₹3,54,000</td>
-      <td class="num">2</td>
-      <td class="num">10/18</td>
-      <td class="num" style="color:var(--muted);">2W/0L</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill success" style="width:69.9%;"></div></div></td>
+      <td class="num">1</td>
+      <td class="num">7/15</td>
+      <td class="num" style="color:var(--muted);">1W/0L</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill success" style="width:38.5%;"></div></div></td>
     </tr><tr>
       <td><strong>Effie India 2025</strong></td>
       <td class="num">₹3,51,738</td>
       <td class="num">4</td>
       <td class="num">2/8</td>
       <td class="num" style="color:var(--muted);">2W/2L</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill success" style="width:69.5%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill success" style="width:38.2%;"></div></div></td>
     </tr><tr>
       <td><strong>Maddies Award 2025</strong></td>
       <td class="num">₹1,41,600</td>
       <td class="num">1</td>
       <td class="num">2/5</td>
       <td class="num" style="color:var(--muted);">1W/0L</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill success" style="width:28.0%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill success" style="width:15.4%;"></div></div></td>
     </tr><tr>
       <td><strong>ET Sharks Awards'26</strong></td>
       <td class="num">₹1,36,880</td>
       <td class="num">1</td>
       <td class="num">0/4</td>
       <td class="num" style="color:var(--muted);">0W/0L/1T</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:27.0%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:14.9%;"></div></div></td>
     </tr><tr>
       <td><strong>e4m ICMA 2025</strong></td>
       <td class="num">₹1,18,000</td>
       <td class="num">1</td>
       <td class="num">2/3</td>
       <td class="num" style="color:var(--muted);">1W/0L</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill success" style="width:23.3%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill success" style="width:12.8%;"></div></div></td>
     </tr><tr>
       <td><strong>Good Ad Matters Awards 2026</strong></td>
       <td class="num">₹1,06,200</td>
       <td class="num">7</td>
       <td class="num">0/10</td>
-      <td class="num" style="color:var(--muted);">0W/0L/7T</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:21.0%;"></div></div></td>
+      <td class="num" style="color:var(--muted);">1W/6L</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill " style="width:11.5%;"></div></div></td>
     </tr><tr>
       <td><strong>Cairns Crocodiles 2026</strong></td>
       <td class="num">₹1,04,339</td>
       <td class="num">2</td>
       <td class="num">0/2</td>
-      <td class="num" style="color:var(--muted);">0W/0L/2T</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:20.6%;"></div></div></td>
+      <td class="num" style="color:var(--muted);">1W/1L</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill " style="width:11.3%;"></div></div></td>
     </tr><tr>
-      <td><strong>Fevicol MR Case Study</strong></td>
-      <td class="num">₹94,400</td>
+      <td><strong>Cannes Lions 2026</strong></td>
+      <td class="num">₹91,918</td>
       <td class="num">1</td>
-      <td class="num">—</td>
+      <td class="num">0/1</td>
+      <td class="num" style="color:var(--muted);">0W/0L/1T</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill warning" style="width:10.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>ET MarTech Plus Awards</strong></td>
+      <td class="num">₹89,680</td>
+      <td class="num">1</td>
+      <td class="num">1/1</td>
+      <td class="num" style="color:var(--muted);">1W/0L</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill success" style="width:9.7%;"></div></div></td>
+    </tr><tr>
+      <td><strong>ET Shark Awards</strong></td>
+      <td class="num">₹84,000</td>
+      <td class="num">1</td>
+      <td class="num">0/3</td>
       <td class="num" style="color:var(--muted);">0W/0L</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill " style="width:18.6%;"></div></div></td>
-    </tr>
-    </tbody>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill " style="width:9.1%;"></div></div></td>
+    </tr></tbody>
   </table>
-  <div style="margin-top:12px; font-size:12px; color:var(--muted); font-family:'JetBrains Mono', monospace;">W = won rows · L = lost rows · T = TBA (pending)</div>
+  <div style="margin-top:12px; font-size:12px; color:var(--muted); font-family:'JetBrains Mono',monospace;">W = won rows · L = lost rows · T = TBA (pending)</div>
 </section>
 
 
 <section id="s7">
-  <div class="section-header">
-    <div class="section-number">07</div>
-    <h2 class="section-title display">Spend by Client &amp; Brand</h2>
-  </div>
-  <p class="section-lede">Excluding internal/individual category (₹13.80L &mdash; includes Design Yatra travel and Schbang internal team nominations). NMACC, Mahindra Rise, and Britannia Croissant lead client-specific spend.</p>
+  <div class="section-header"><div class="section-number">07</div><h2 class="section-title display">Spend by Client &amp; Brand</h2></div>
+  <p class="section-lede">Excludes internal/individual category (which holds Design Yatra travel + Schbang's own bulk-entry costs). Britannia Croissants and Mahindra Rise are the heaviest paid-for clients; NMACC and Enamor follow.</p>
 
   <table class="data-table">
-    <thead>
-      <tr>
-        <th>Client / Brand</th>
-        <th class="num">Total Spend</th>
-        <th class="num">Schbang ₹</th>
-        <th class="num">Client ₹</th>
-        <th class="num">Camps</th>
-        <th class="num">Won/Sub</th>
-        <th style="text-align:left;">Share</th>
-      </tr>
-    </thead>
-    <tbody>
-      <tr>
+    <thead><tr>
+      <th>Client / Brand</th><th class="num">Total</th><th class="num">Schbang</th><th class="num">Client</th>
+      <th class="num">Camps</th><th class="num">Won/Sub</th><th style="text-align:left;">Share</th>
+    </tr></thead>
+    <tbody><tr>
       <td><strong>NMACC</strong></td>
       <td class="num">₹2,19,764</td>
       <td class="num" style="color:var(--ink-soft);">₹0</td>
       <td class="num" style="color:var(--ink-soft);">₹2,19,764</td>
       <td class="num">2</td>
       <td class="num">2/7</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:100.0%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:100.0%;"></div></div></td>
     </tr><tr>
       <td><strong>Mahindra Rise</strong></td>
-      <td class="num">₹1,58,412</td>
-      <td class="num" style="color:var(--ink-soft);">₹89,472</td>
+      <td class="num">₹2,04,428</td>
+      <td class="num" style="color:var(--ink-soft);">₹1,35,488</td>
       <td class="num" style="color:var(--ink-soft);">₹68,940</td>
-      <td class="num">4</td>
-      <td class="num">0/8</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:72.1%;"></div></div></td>
+      <td class="num">8</td>
+      <td class="num">0/13</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:93.0%;"></div></div></td>
     </tr><tr>
       <td><strong>Britannia Croissant</strong></td>
       <td class="num">₹1,56,328</td>
@@ -842,23 +779,31 @@
       <td class="num" style="color:var(--ink-soft);">₹1,04,219</td>
       <td class="num">1</td>
       <td class="num">1/3</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:71.1%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:71.1%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Enamor</strong></td>
+      <td class="num">₹1,39,381</td>
+      <td class="num" style="color:var(--ink-soft);">₹38,939</td>
+      <td class="num" style="color:var(--ink-soft);">₹1,00,442</td>
+      <td class="num">4</td>
+      <td class="num">1/6</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:63.4%;"></div></div></td>
     </tr><tr>
       <td><strong>Bridgestone</strong></td>
       <td class="num">₹1,38,058</td>
       <td class="num" style="color:var(--ink-soft);">₹1,38,058</td>
       <td class="num" style="color:var(--ink-soft);">₹0</td>
-      <td class="num">7</td>
+      <td class="num">8</td>
       <td class="num">2/9</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:62.8%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:62.8%;"></div></div></td>
     </tr><tr>
-      <td><strong>Enamor</strong></td>
-      <td class="num">₹1,24,042</td>
-      <td class="num" style="color:var(--ink-soft);">₹23,600</td>
-      <td class="num" style="color:var(--ink-soft);">₹1,00,442</td>
-      <td class="num">3</td>
-      <td class="num">1/5</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:56.4%;"></div></div></td>
+      <td><strong>Tata Capital</strong></td>
+      <td class="num">₹1,35,765</td>
+      <td class="num" style="color:var(--ink-soft);">₹36,614</td>
+      <td class="num" style="color:var(--ink-soft);">₹99,151</td>
+      <td class="num">6</td>
+      <td class="num">0/8</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:61.8%;"></div></div></td>
     </tr><tr>
       <td><strong>McCain</strong></td>
       <td class="num">₹1,18,000</td>
@@ -866,15 +811,7 @@
       <td class="num" style="color:var(--ink-soft);">₹59,000</td>
       <td class="num">1</td>
       <td class="num">2/3</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:53.7%;"></div></div></td>
-    </tr><tr>
-      <td><strong>Tata Capital</strong></td>
-      <td class="num">₹1,05,087</td>
-      <td class="num" style="color:var(--ink-soft);">₹36,614</td>
-      <td class="num" style="color:var(--ink-soft);">₹68,474</td>
-      <td class="num">4</td>
-      <td class="num">0/6</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:47.8%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:53.7%;"></div></div></td>
     </tr><tr>
       <td><strong>Fevicol</strong></td>
       <td class="num">₹93,503</td>
@@ -882,7 +819,15 @@
       <td class="num" style="color:var(--ink-soft);">₹93,503</td>
       <td class="num">2</td>
       <td class="num">1/3</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:42.5%;"></div></div></td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:42.5%;"></div></div></td>
+    </tr><tr>
+      <td><strong>L'Oréal Professionnel</strong></td>
+      <td class="num">₹92,033</td>
+      <td class="num" style="color:var(--ink-soft);">₹92,033</td>
+      <td class="num" style="color:var(--ink-soft);">₹0</td>
+      <td class="num">3</td>
+      <td class="num">0/6</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:41.9%;"></div></div></td>
     </tr><tr>
       <td><strong>Bajaj Consumer Care Limited</strong></td>
       <td class="num">₹89,680</td>
@@ -890,357 +835,1296 @@
       <td class="num" style="color:var(--ink-soft);">₹89,680</td>
       <td class="num">1</td>
       <td class="num">1/1</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:40.8%;"></div></div></td>
-    </tr><tr>
-      <td><strong>Britannia</strong></td>
-      <td class="num">₹84,000</td>
-      <td class="num" style="color:var(--ink-soft);">₹28,000</td>
-      <td class="num" style="color:var(--ink-soft);">₹56,000</td>
-      <td class="num">1</td>
-      <td class="num">0/3</td>
-      <td class="bar-cell"><div class="inline-bar"><div class="inline-bar-fill" style="width:38.2%;"></div></div></td>
-    </tr>
-    </tbody>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill" style="width:40.8%;"></div></div></td>
+    </tr></tbody>
   </table>
 </section>
 
 
 <section id="s8">
-  <div class="section-header">
-    <div class="section-number">08</div>
-    <h2 class="section-title display">Awards Won</h2>
-  </div>
-  <p class="section-lede">30 awards claimed across 24 winning entries. Adgully DIGIXX 2026 delivered 10 wins from a pooled ₹3.54L bulk submission — cost sits in the agency books but wins belong to specific brand campaigns, attributed individually below.</p>
+  <div class="section-header"><div class="section-number">08</div><h2 class="section-title display">Awards Showcase</h2></div>
+  <p class="section-lede">All 85 awards captured in the Peoplebox win register, organised chronologically. 64 announced within FY25-26; 21 announced in Apr–May 2026 (TBA pipeline resolving).</p>
 
-  <div style="display:flex; gap:24px; margin-bottom:24px; font-family:'JetBrains Mono', monospace; font-size: 13px; flex-wrap: wrap;">
-    <span>🥇 Gold explicit: <strong>9</strong></span>
-    <span>🥈 Silver explicit: <strong>8</strong></span>
-    <span>🥉 Bronze explicit: <strong>4</strong></span>
-    <span style="color:var(--muted);">(Remaining wins: metal not specified in row)</span>
+  <div class="medal-summary">
+    <div class="medal-card gold">
+      <div class="n">22</div>
+      <div class="lbl">Gold</div>
+    </div>
+    <div class="medal-card silver">
+      <div class="n">13</div>
+      <div class="lbl">Silver</div>
+    </div>
+    <div class="medal-card bronze">
+      <div class="n">18</div>
+      <div class="lbl">Bronze</div>
+    </div>
+    <div class="medal-card elephant">
+      <div class="n">1</div>
+      <div class="lbl">Blue Elephant</div>
+    </div>
+    <div class="medal-card baby-elephant">
+      <div class="n">7</div>
+      <div class="lbl">Baby Blue Elephant</div>
+    </div>
+    <div class="medal-card merit">
+      <div class="n">3</div>
+      <div class="lbl">Merit / Cert</div>
+    </div>
+    <div class="medal-card">
+      <div class="n">21</div>
+      <div class="lbl">Unspecified</div>
+    </div>
   </div>
 
-  <div class="wins-grid">
-    <div class="win-card">
-      <div class="win-show">ET DigiPlus Awards</div>
-      <div class="win-brand">Dominos India</div>
-      <div class="win-detail">ET DigiPlus Awards 2025 - Integrated Digtal Marketing Campaign - SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹34,220</span>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">April 2025</span>
+      <span class="month-count">3 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile unspecified">
+        <div class="show">THE MOMMYS 2025</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">BEST MOMENT MARKETING POST - WINNER</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Social Samosa Top 30u30</div>
-      <div class="win-brand">Individual</div>
-      <div class="win-detail">30u30</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹3,540</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">THE MOMMYS 2025</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">FUNNIEST SOCIAL MEDIA CAMPAIGN - WINNER</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">ET MarTech Plus Awards</div>
-      <div class="win-brand">Bajaj Consumer Care Limited(HQI campaign)</div>
-      <div class="win-detail">FMCG - Personal Brand Care and Cosmetics</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹89,680</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">THE MOMMYS 2025</div>
+        <div class="brand">Dominos</div>
+        <div class="campaign">Pizza Day 2025</div>
+        <div class="category">BEST COPYWRITING ON A SOCIAL MEDIA POST - WINNER</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">e4m ICMA 2025</div>
-      <div class="win-brand">McCain(Winter & Diwali Campaigns)</div>
-      <div class="win-detail">1. Best Content Marketing on Films
-2. Best Use of Micro Influencers in Content Marketing</div>
-      <div class="win-meta">
-        <span class="qty">✦ 2 WON</span>
-        <span>₹1,18,000</span>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">May 2025</span>
+      <span class="month-count">30 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile baby-elephant">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Happydent</div>
+        <div class="campaign">Keeps apart</div>
+        <div class="category">Advertising Outdoor Posters Series</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">e4m Mavericks Awards</div>
-      <div class="win-brand">UltraTech Cement(Infinity Zoom)</div>
-      <div class="win-detail">Best Social Media Campaign-Over all - GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹15,576</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Fevicol</div>
+        <div class="campaign">House of Cards: Fevicol Edition</div>
+        <div class="category">Advertising Digital, Social & Technology(Social Media Advertising > Channels On Social Media) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Maddies Award 2025</div>
-      <div class="win-brand">POTO</div>
-      <div class="win-detail">1) e4m Maddies Awards 2025 -  Amplification - BRONZE
-2) e4m Maddies Awards 2025 -  Best Multi Mobile Channel Campaign - GOLD/SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 2 WON</span>
-        <span>₹1,41,600</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Happydent</div>
+        <div class="campaign">Keeps apart</div>
+        <div class="category">Craft Industry Craft(Art Direction > Press - Series) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Effie India 2025</div>
-      <div class="win-brand">THE DAY CREATIVITY STOPPED DRYING UP</div>
-      <div class="win-detail">EFFIE INDIA 2025 - Foods - Integrated Advertising Campaign : Products - BRONZE</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹78,164</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Advertising Press(Innovation In Press Advertising - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Effie India 2025</div>
-      <div class="win-brand">Prashant</div>
-      <div class="win-detail">EFFIE INDIA 2025 - Foods - Desserts, Chocolates and Confectionary - SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹1,56,328</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Experience & Engagement Direct(Press, Poster, Mailers & Printed Material) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Indian Television DMEA Awards 2025</div>
-      <div class="win-brand">Onam</div>
-      <div class="win-detail">1. Automobile - SILVER
-2. Best Use of AI / Gen-AI - GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 2 WON</span>
-        <span>₹23,600</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Experience & Engagement Creative Use Of Media(Use Of Traditional Media > Use Of Publications) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Indian Television DMEA Awards 2025</div>
-      <div class="win-brand">Waterproofing ka Baap hai Dr. Fixit</div>
-      <div class="win-detail">Best Use of Social Media Marketing - SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹23,600</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Sector Specific Health & Pharma(Health & Wellbeing > Film) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Indian Television DMEA Awards 2025</div>
-      <div class="win-brand">Ban the Dumb Bra</div>
-      <div class="win-detail">Branded Awareness Campaign - SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹23,600</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Sector Specific Health & Pharma Health & Wellbeing > Integrated Campaign) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Social Samosa Top 40u40</div>
-      <div class="win-brand">Individual/Team</div>
-      <div class="win-detail">Afshaad Kelawala
-Jitto George
-Indraneel Gawde</div>
-      <div class="win-meta">
-        <span class="qty">✦ 3 WON</span>
-        <span>₹49,553</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Creativity For Good(Public Service Announcements) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Agency Reporter 40u40 Awards 2025</div>
-      <div class="win-brand">Individual/Team</div>
-      <div class="win-detail">Chirag Shah - 40u40</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>₹7,080</span>
+
+      <div class="win-tile unspecified">
+        <div class="show">2025 KYOORIUS CREATIVE AWARDS</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">Creativity For Good(Purpose & Cause-Based Marketing) - The First List</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Cairns and Hatchlings 2026</div>
-      <div class="win-brand">Individual/Team</div>
-      <div class="win-detail">1. Beverly Coutinho and Sneiden D'souza
-2. Priyanka Gohil and Aman Aragonda</div>
-      <div class="win-meta">
-        <span class="qty">✦ 2 WON</span>
-        <span>₹56,164</span>
+
+      <div class="win-tile gold">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">DIGITAL-Best in Moment Marketing</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Enamor — Bodysync</div>
-      <div class="win-detail">Best Influencer Amplification — GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">DIGITAL-Social Media (Co-Creation/Crowd sourcing/Community Building)</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">SheIsOnTheRise — IWD 2025</div>
-      <div class="win-detail">Creative Use of Technology — GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">DIGITAL-Best in Creator/Influencer Partnerships</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">The Day Creativity Stopped Drying Up</div>
-      <div class="win-detail">Business to Consumer (B2C) — GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile merit">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Skybags Backpack</div>
+        <div class="campaign">Trailbags</div>
+        <div class="category">STILL PRINT-FMCG - Personal Care, Home Care, Healthcare & Other</div>
+        <div class="footer">
+          <span class="medal-badge merit">MERIT/CERT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">4th Umpire</div>
-      <div class="win-detail">Best Consumer Engagement Campaign (Multiple Platforms) — GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Skybags Backpack</div>
+        <div class="campaign">Trailbags</div>
+        <div class="category">STILL PRINT- STILL CRAFT-Illustration</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Waterproofing ka Baap hai Dr. Fixit</div>
-      <div class="win-detail">Best Short Video Campaign (Multiple Platforms) — SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile merit">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">UltraTech Cement</div>
+        <div class="campaign">Infinity Zoom</div>
+        <div class="category">VIDEO CRAFT-Animation</div>
+        <div class="footer">
+          <span class="medal-badge merit">MERIT/CERT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Waterproofing ka Baap hai Dr. Fixit</div>
-      <div class="win-detail">Best Use of Social Media in Brand Activation — SILVER</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">PUBLISHER ABBY-Best promotion of a CSR / Cause related Marketing initiative in traditional or online space</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Enamor — Bodysync</div>
-      <div class="win-detail">Best Experiential Campaign — BRONZE</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">DIRECT-Direct Response - PRESS</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Enamor — Bodysync</div>
-      <div class="win-detail">Insight and Research — GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">DIRECT-Direct Response - Flat Mail (without bulky enclosures)</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Pack One for Pintu</div>
-      <div class="win-detail">Best Campaign Innovation — BRONZE</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">HEALTH ABBY-Non-profit/Foundation-led Education & Awareness</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
-    </div><div class="win-card">
-      <div class="win-show">Adgully DIGIXX 2026</div>
-      <div class="win-brand">Schbang (Agency)</div>
-      <div class="win-detail">Agency of the Year (Adgully's Choice) — GOLD</div>
-      <div class="win-meta">
-        <span class="qty">✦ 1 WON</span>
-        <span>Pooled in ₹3.54L bulk entry</span>
+
+      <div class="win-tile merit">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">RED ABBY-Poverty, hunger, education</div>
+        <div class="footer">
+          <span class="medal-badge merit">MERIT/CERT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">ABBY CREATIVE AWARDS 2025 POWERED BY ONE SHOW</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack One For Pintu</div>
+        <div class="category">YOUNG MAVERICK ABBY AWARD-Film</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">BRAND DISRUPTION AWARDS 2025</div>
+        <div class="brand">UltraTech Cement</div>
+        <div class="campaign">One Home One Chance: No.1 Home Building Partner in Every Stage</div>
+        <div class="category">Best B2C Marketing Campaign</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile baby-elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Social Media Advertising: (Topical Social OR Real-Time Response)</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile baby-elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Social Media Advertising: (User Engagement & Community Building)</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Digital Storytelling (Real-Time Contextual Content)</div>
+        <div class="footer">
+          <span class="medal-badge elephant">BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile baby-elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Use Of Humour In Digital or Social Advertising</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile baby-elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Co-Creation & User-Generated Content</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile baby-elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Talent: Digital & Social</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile baby-elephant">
+        <div class="show">Kyoorius</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Digital Storytelling (Real-Time Contextual Content)</div>
+        <div class="footer">
+          <span class="medal-badge baby-elephant">BABY BLUE ELEPHANT</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">July 2025</span>
+      <span class="month-count">7 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile unspecified">
+        <div class="show">Meta Reels Impact Awards</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Best in Brand Category Awards - WINNER</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">SHARKS AWARDS 2025</div>
+        <div class="brand">Himalaya PartySmart</div>
+        <div class="campaign">Party Hai Toh PartySmart</div>
+        <div class="category">Use Of Digital Channel</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">SHARKS AWARDS 2025</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant</div>
+        <div class="category">Influencer Marketing Campaign</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">SHARKS AWARDS 2025</div>
+        <div class="brand">UltraTech Cement</div>
+        <div class="campaign">One Home One Chance: No.1 Home Building Partner in Every Stage</div>
+        <div class="category">B2C Campaign</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">SHARKS AWARDS 2025</div>
+        <div class="brand">ACCA</div>
+        <div class="campaign">Sapno Ke Shutter</div>
+        <div class="category">Education</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">SHARKS AWARDS 2025</div>
+        <div class="brand">Dominos</div>
+        <div class="campaign">Pizza Day 2025</div>
+        <div class="category">Restaurants & QSR</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">SHARKS AWARDS 2025</div>
+        <div class="brand">Sellers on Amazon</div>
+        <div class="campaign">Amazon Ka Bharosa</div>
+        <div class="category">B2B Campaign</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">September 2025</span>
+      <span class="month-count">4 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile gold">
+        <div class="show">ET DigiPlus Awards 2025</div>
+        <div class="brand">Mahindra Rise</div>
+        <div class="campaign">International Women's Day 2025</div>
+        <div class="category">Use of Mobile</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">ET DigiPlus Awards 2025</div>
+        <div class="brand">Godrej Design Labs</div>
+        <div class="campaign">How Godrej pioneered BIS-Safe Revolution for Jewellers</div>
+        <div class="category">B2B Campaign</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">ET DigiPlus Awards 2025</div>
+        <div class="brand">Dominos</div>
+        <div class="campaign">Domino’s Pizza India & Schbang Digital Solutions</div>
+        <div class="category">Integrated Digtal Marketing Campaign</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">ET MarTech+ Awards 2025</div>
+        <div class="brand">Bajaj Almond</div>
+        <div class="campaign">Hair Quality Index Ft. Bajaj Almond Drops</div>
+        <div class="category">FMCG- Personal Care and Cosmetics</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">October 2025</span>
+      <span class="month-count">1 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile gold">
+        <div class="show">e4m Mavericks Award 2025</div>
+        <div class="brand">UltraTech Cement</div>
+        <div class="campaign">Infinity Zoom</div>
+        <div class="category">Best Social Media Campaign-Over all</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">November 2025</span>
+      <span class="month-count">7 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile gold">
+        <div class="show">Indian Television DMEA Awards</div>
+        <div class="brand">Dr. Fixit</div>
+        <div class="campaign">Waterproofing ka Baap hai Dr. Fixit</div>
+        <div class="category">Best Use of Social Media Marketing</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Indian Television DMEA Awards</div>
+        <div class="brand">Bridgestone</div>
+        <div class="campaign">Grip That Never Lets Go</div>
+        <div class="category">Technology Awards - Best Use Of Ai / Gen-Ai</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">Indian Television DMEA Awards</div>
+        <div class="brand">Enamor</div>
+        <div class="campaign">Bodysync by Enamor</div>
+        <div class="category">Branded Awareness Campaign</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">Indian Television DMEA Awards</div>
+        <div class="brand">Bridgestone</div>
+        <div class="campaign">Grip That Never Lets Go</div>
+        <div class="category">Automobile</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">e4m Media Ace Awards</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Schbang</div>
+        <div class="category">Digital Marketing Agency of the Year- Independent/ Non-Network - RUNNER UP</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">e4m Media Ace Awards</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Schbang</div>
+        <div class="category">Large Content Marketing Agency of the Year - RUNNER UP</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">e4m Media Ace Awards</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Harshil Karia</div>
+        <div class="category">Digital Agency Head of the Year - RUNNER UP</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">December 2025</span>
+      <span class="month-count">7 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile bronze">
+        <div class="show">ICMA 2025</div>
+        <div class="brand">McCain Food</div>
+        <div class="campaign">McCain Diwali Jugalbandi</div>
+        <div class="category">CONTENT MARKETING BY MEDIA- Best Content Marketing on Films</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">ICMA 2025</div>
+        <div class="brand">McCain Food</div>
+        <div class="campaign">McCain Diwali Jugalbandi</div>
+        <div class="category">CONTENT MARKETING BY ACTIVITY - Best Use of Micro Influencers in Content Marketing -</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">Smarties X Global 2025</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack one for Pintu</div>
+        <div class="category">purpose-driven marketing, Brand Purpose / Activism</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">Smarties X Global 2025</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack one for Pintu</div>
+        <div class="category">small budget, big impact</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">e4m Maddies Awards 2025</div>
+        <div class="brand">NMACC</div>
+        <div class="campaign">Phantom Of The Opera</div>
+        <div class="category">Best Multi Mobile Channel Campaign</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">e4m Maddies Awards 2025</div>
+        <div class="brand">NMACC</div>
+        <div class="campaign">Phantom Of The Opera</div>
+        <div class="category">Amplification</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">e4m MartechAI Awards 2025</div>
+        <div class="brand">Mahindra Rise</div>
+        <div class="campaign">International Women's Day 2025</div>
+        <div class="category">Best Use of AI in Marketing</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">February 2026</span>
+      <span class="month-count">5 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile silver">
+        <div class="show">EFFIE INDIA 2025</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Croissant Prashant</div>
+        <div class="category">Foods - Desserts, Chocolates and Confectionary</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">EFFIE INDIA 2025</div>
+        <div class="brand">Fevicol</div>
+        <div class="campaign">THE DAY CREATIVITY STOPPED DRYING UP</div>
+        <div class="category">Foods - Integrated Advertising Campaign : Products</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">EFFIE INDIA 2025</div>
+        <div class="brand">Juzt Jelly + Center Fruit</div>
+        <div class="campaign">India Goes Laplaplap! Bringing Centerfruit’s irresistible taste back into popular culture.</div>
+        <div class="category">Integrated Advertising Campaign : Products</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">e4m IMA 2025</div>
+        <div class="brand">Britannia</div>
+        <div class="campaign">Good Day Maha Kumbh</div>
+        <div class="category">Best Use of Experiential Marketing</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">e4m IMA 2025</div>
+        <div class="brand">Britannia</div>
+        <div class="campaign">Imagine It BourbonIT</div>
+        <div class="category">Best Use of Technology</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">April 2026</span>
+      <span class="month-count">14 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile gold">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Enamor</div>
+        <div class="campaign">Enamor Bodysync</div>
+        <div class="category">Best Influencer Amplification</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Mahindra Rise</div>
+        <div class="campaign">SheIsOnTheRise International Women's Day 2025</div>
+        <div class="category">Creative Use of Technology</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">fevicol</div>
+        <div class="campaign">The Day Creativity Stopped Drying Up</div>
+        <div class="category">Business to Consumer (B2C)</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Britannia</div>
+        <div class="campaign">4th Umpire</div>
+        <div class="category">GOLD</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Enamor</div>
+        <div class="campaign">Enamor Bodysync</div>
+        <div class="category">Insight and Research</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Schbang</div>
+        <div class="category">GOLD</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Dr. Fixit</div>
+        <div class="campaign">Waterproofing Ka Baap Hai Dr Fixit</div>
+        <div class="category">Best Short Video Campaign (Multiple Platforms)</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Dr. Fixit</div>
+        <div class="campaign">Waterproofing Ka Baap Hai Dr Fixit</div>
+        <div class="category">Best Use of Social Media in Brand Activation</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Enamor</div>
+        <div class="campaign">Enamor Bodysync</div>
+        <div class="category">Best Experiential Campaign</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile bronze">
+        <div class="show">Adgully DIGIXX Awards 2026</div>
+        <div class="brand">Robin Hood Army</div>
+        <div class="campaign">Pack one for Pintu</div>
+        <div class="category">BRONZE</div>
+        <div class="footer">
+          <span class="medal-badge bronze">BRONZE</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">IMPACT Digital Influencer Awards 2026</div>
+        <div class="brand">Indriya</div>
+        <div class="campaign">Anantara & Rajmudra</div>
+        <div class="category">Retail E Commerce - Best Regional Content</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">IMPACT Digital Influencer Awards 2026</div>
+        <div class="brand">Indriya</div>
+        <div class="campaign">Indriya Diamond Collection Campaign</div>
+        <div class="category">Most Creative Influencer Marketing Campaign</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">e4m RetailEX Awards 2026</div>
+        <div class="brand">Indriya</div>
+        <div class="campaign">How Indriya took over the festive season</div>
+        <div class="category">Best Use of Social Media</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">e4m RetailEX Awards 2026</div>
+        <div class="brand">Indriya</div>
+        <div class="campaign">Indriya Multi Influencer Campaign</div>
+        <div class="category">Best Macro Influencer Collaboration</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="month-group">
+    <div class="month-header">
+      <span class="month-name">May 2026</span>
+      <span class="month-count">7 AWARDS</span>
+    </div>
+    <div class="wins-list">
+
+      <div class="win-tile unspecified">
+        <div class="show">Abby Awards 2026</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Stop Blaming Her</div>
+        <div class="category">Social Content & Influencer Marketing - Social Film- Stop Blaming her</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">Cairns Crocodiles Award 2026</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">India Called It Prashant, Not Croissant</div>
+        <div class="category">South Asia Campaign of the Year</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">International</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">Cairns Hatchlings</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Schbang</div>
+        <div class="category">Digital Category</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">International</span>
+        </div>
+      </div>
+
+      <div class="win-tile unspecified">
+        <div class="show">Digital Customer Experience Awards</div>
+        <div class="brand">Schbang (Agency)</div>
+        <div class="campaign">Schbang</div>
+        <div class="category">Martech Agency of the Year</div>
+        <div class="footer">
+          <span class="medal-badge unspecified">—</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">ET Brand Disruption Award 2026</div>
+        <div class="brand">Enamor</div>
+        <div class="campaign">Enamor Bodysync</div>
+        <div class="category">Most Disruptive Influencer Marketing Campaign</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile silver">
+        <div class="show">Good Ads Matter Awards 2026</div>
+        <div class="brand">Britannia Croissants</div>
+        <div class="campaign">Britannia Prashant (Croissant)</div>
+        <div class="category">Best use of Influencers</div>
+        <div class="footer">
+          <span class="medal-badge silver">SILVER</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
+      </div>
+
+      <div class="win-tile gold">
+        <div class="show">e4m Performance Marketing Awards</div>
+        <div class="brand">Mahindra Rise</div>
+        <div class="campaign">SheIsOnTheRise International Women's Day 2025</div>
+        <div class="category">. Best Use of Personalization in Marketing</div>
+        <div class="footer">
+          <span class="medal-badge gold">GOLD</span>
+          <span style="color:var(--muted);">Domestic</span>
+        </div>
       </div>
     </div>
   </div>
 </section>
 
-
 <section id="s9">
-  <div class="section-header">
-    <div class="section-number">09</div>
-    <h2 class="section-title display">Cost Efficiency</h2>
-  </div>
-  <p class="section-lede">Two views on ROI: what it costs to take home each award, and how capital was split between campaigns that converted versus those that did not. TBA pipeline excluded — efficiency metrics only count decided outcomes.</p>
+  <div class="section-header"><div class="section-number">09</div><h2 class="section-title display">Wins by Brand</h2></div>
+  <p class="section-lede">Britannia Croissants (16 wins, mostly Prashant) and Robin Hood Army (16 wins, Pack One For Pintu — a pro-bono campaign) tied for the most decorated brand of the year.</p>
 
-  <div class="stats-grid">
-    <div class="stat accent">
-      <span class="stat-label">Cost per Award Won</span>
-      <div class="stat-value">₹127.7<span class="unit">K</span></div>
-      <div class="stat-sub">₹38.31L ÷ 30 awards</div>
-    </div>
-    <div class="stat success">
-      <span class="stat-label">Winning-Campaign Spend</span>
-      <div class="stat-value">₹11.7<span class="unit">L</span></div>
-      <div class="stat-sub">16 campaigns · 30% of total</div>
-    </div>
-    <div class="stat">
-      <span class="stat-label">Losing-Campaign Spend</span>
-      <div class="stat-value">₹6.0<span class="unit">L</span></div>
-      <div class="stat-sub">23 campaigns · 16% of total</div>
-    </div>
-    <div class="stat warning">
-      <span class="stat-label">Cost per Winning Campaign</span>
-      <div class="stat-value">₹73.4<span class="unit">K</span></div>
-      <div class="stat-sub">average across 16 wins</div>
-    </div>
-  </div>
+  <table class="data-table">
+    <thead><tr>
+      <th>Brand</th><th class="num">Awards</th><th class="num">Share</th>
+      <th>Medal Split</th><th style="text-align:left;">Relative</th>
+    </tr></thead>
+    <tbody><tr>
+      <td><strong>Britannia Croissants</strong></td>
+      <td class="num">16</td>
+      <td class="num">18.8%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">2G · 2S · 2B · 6BBE · 1BE · 3—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:100.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Robin Hood Army</strong></td>
+      <td class="num">16</td>
+      <td class="num">18.8%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">8B · 1M · 7—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:100.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Schbang (Agency)</strong></td>
+      <td class="num">8</td>
+      <td class="num">9.4%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">2G · 6—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:50.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Enamor</strong></td>
+      <td class="num">5</td>
+      <td class="num">5.9%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">3G · 1S · 1B</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:31.2%;"></div></div></td>
+    </tr><tr>
+      <td><strong>UltraTech Cement</strong></td>
+      <td class="num">4</td>
+      <td class="num">4.7%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">2G · 1S · 1M</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:25.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Mahindra Rise</strong></td>
+      <td class="num">4</td>
+      <td class="num">4.7%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">4G</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:25.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Indriya</strong></td>
+      <td class="num">4</td>
+      <td class="num">4.7%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">2G · 2S</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:25.0%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Dominos</strong></td>
+      <td class="num">3</td>
+      <td class="num">3.5%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">2S · 1—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:18.8%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Dr. Fixit</strong></td>
+      <td class="num">3</td>
+      <td class="num">3.5%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">1G · 2S</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:18.8%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Britannia</strong></td>
+      <td class="num">3</td>
+      <td class="num">3.5%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">2G · 1B</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:18.8%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Happydent</strong></td>
+      <td class="num">2</td>
+      <td class="num">2.4%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">1BBE · 1—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:12.5%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Fevicol</strong></td>
+      <td class="num">2</td>
+      <td class="num">2.4%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">1B · 1—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:12.5%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Skybags Backpack</strong></td>
+      <td class="num">2</td>
+      <td class="num">2.4%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">1B · 1M</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:12.5%;"></div></div></td>
+    </tr><tr>
+      <td><strong>Bridgestone</strong></td>
+      <td class="num">2</td>
+      <td class="num">2.4%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">1G · 1S</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:12.5%;"></div></div></td>
+    </tr><tr>
+      <td><strong>McCain Food</strong></td>
+      <td class="num">2</td>
+      <td class="num">2.4%</td>
+      <td style="color:var(--muted); font-family:'JetBrains Mono', monospace; font-size:12px;">1B · 1—</td>
+      <td style="min-width:140px;"><div class="inline-bar"><div class="inline-bar-fill gold" style="width:12.5%;"></div></div></td>
+    </tr></tbody>
+  </table>
+  <div style="margin-top:12px; font-size:12px; color:var(--muted); font-family:'JetBrains Mono', monospace;">G=Gold · S=Silver · B=Bronze · BBE=Baby Blue Elephant · BE=Blue Elephant · M=Merit · —=Unspecified</div>
 
-  <div class="insight green" style="margin-top:24px;">
-    <div class="insight-title">Ratio: Winning spend is 1.96× losing spend</div>
-    <div class="insight-body">Of the ₹17.73L spent on campaigns with known outcomes, 66% went to winners. The remaining ₹21.85L in TBA / admin / travel will reshape this ratio materially as results come in. The top-ROI show was <strong>Adgully DIGIXX 2026</strong> at ₹35.4K per win. The least efficient known outcome set is the <strong>Good Ad Matters</strong> 7-campaign entry cluster (₹1.06L, all TBA — but jury risk concentrated in a single paid batch).</div>
+  <div class="insight gold" style="margin-top:24px;">
+    <div class="insight-title">Pack One For Pintu — Robin Hood Army's pro-bono campaign swept the year</div>
+    <div class="insight-body">16 individual awards across Kyoorius 2025 (7), ABBY 2025 (7), Smarties X Global 2025 (2), and Adgully DIGIXX 2026 (1 Bronze for Campaign Innovation). This is a pro-bono Robin Hood Army campaign — zero client revenue, full Schbang craft investment. From an agency-brand and creative-craft standpoint, the highest-ROI work of the year.</div>
   </div>
 </section>
 
 
 <section id="s10">
-  <div class="section-header">
-    <div class="section-number">10</div>
-    <h2 class="section-title display">Payment Status</h2>
+  <div class="section-header"><div class="section-number">10</div><h2 class="section-title display">Cost Efficiency</h2></div>
+  <p class="section-lede">Two ROI lenses: average cost per individual award from FY25-26 budget alone (₹160.5K), and broader cost-per-recognition counting Peoplebox wins from all submission years (₹51.0K).</p>
+
+  <div class="stats-grid">
+    <div class="stat accent">
+      <span class="stat-label">Cost per Win (Budget Sheet)</span>
+      <div class="stat-value">₹160.5<span class="unit">K</span></div>
+      <div class="stat-sub">₹43.33L ÷ 27 awards from FY25-26 entries</div>
+    </div>
+    <div class="stat gold">
+      <span class="stat-label">Cost per Win (Peoplebox)</span>
+      <div class="stat-value">₹51.0<span class="unit">K</span></div>
+      <div class="stat-sub">includes wins from prior FY submissions</div>
+    </div>
+    <div class="stat success">
+      <span class="stat-label">Winning-Campaign Spend</span>
+      <div class="stat-value">₹12.4<span class="unit">L</span></div>
+      <div class="stat-sub">17 winning campaigns</div>
+    </div>
+    <div class="stat">
+      <span class="stat-label">Losing-Campaign Spend</span>
+      <div class="stat-value">₹7.8<span class="unit">L</span></div>
+      <div class="stat-sub">33 losing campaigns</div>
+    </div>
   </div>
-  <p class="section-lede">65 of 76 campaigns are marked Paid. 3 rows remain Not Paid within FY scope; 8 rows have no explicit payment status logged (largely admin/travel entries paid directly or via reimbursement).</p>
 
-  <table class="data-table" style="margin-bottom:32px;">
-    <thead>
-      <tr><th>Status</th><th class="num">Campaigns</th><th class="num">Spend</th><th class="num">Share</th></tr>
-    </thead>
-    <tbody><tr>
-      <td><strong>(blank)</strong></td>
-      <td class="num">8</td>
-      <td class="num">₹1,59,752</td>
-      <td class="num">4.2%</td>
-    </tr><tr>
-      <td><strong>Paid</strong></td>
-      <td class="num">65</td>
-      <td class="num">₹35,58,768</td>
-      <td class="num">92.9%</td>
-    </tr><tr>
-      <td><strong>Not Paid</strong></td>
-      <td class="num">3</td>
-      <td class="num">₹1,12,100</td>
-      <td class="num">2.9%</td>
-    </tr></tbody>
-  </table>
-
-  <div class="eyebrow" style="color:var(--ink-soft); margin-bottom:12px;">Not-Paid Rows (In-FY) · Action Required</div>
-  <table class="data-table">
-    <thead>
-      <tr><th>Award Show</th><th>Client</th><th>Brand</th><th class="num">Amount</th><th>Result</th><th>Notes</th></tr>
-    </thead>
-    <tbody><tr>
-      <td><strong>Fevicol MR Case Study</strong></td>
-      <td>—</td>
-      <td>—</td>
-      <td class="num">₹94,400</td>
-      <td><span class="badge badge-blank">N/A</span></td>
-      <td style="font-size:12px; color:var(--muted);">—</td>
-    </tr><tr>
-      <td><strong>Adgully DIGIXX 2026</strong></td>
-      <td>—</td>
-      <td>—</td>
-      <td class="num">₹0</td>
-      <td><span class="badge badge-won">Won</span></td>
-      <td style="font-size:12px; color:var(--muted);">—</td>
-    </tr><tr>
-      <td><strong>MOM MOMMYs Awards | 2026</strong></td>
-      <td>Ritebite Max Protein</td>
-      <td>Mind the Gap</td>
-      <td class="num">₹17,700</td>
-      <td><span class="badge badge-tba">TBA</span></td>
-      <td style="font-size:12px; color:var(--muted);">—</td>
-    </tr></tbody>
-  </table>
-  <div style="margin-top:12px; font-size:13px; color:var(--ink-soft); font-family:'Fraunces', serif; font-style:italic;">Note: Fevicol MR Case Study (proforma 24-Feb-2026, ₹94,400) was confirmed paid during reconciliation and is treated as Paid in all other sections of this report.</div>
+  <div class="insight green" style="margin-top:24px;">
+    <div class="insight-title">Winning spend is 1.58× losing spend</div>
+    <div class="insight-body">Of decided campaigns, ₹12.4L on winners versus ₹7.8L on losers — efficient capital allocation. The TBA pipeline (₹13.83L) will skew this ratio further once Apr-May 2026 results are fully booked. <strong>Adgully DIGIXX 2026</strong> remains the standout: ₹3.54L delivered 10 individual category wins across Enamor (3), Dr. Fixit (2), Britannia/Fevicol (2), Mahindra Rise (1), Robin Hood Army (1), plus the Agency of the Year title for Schbang itself.</div>
+  </div>
 </section>
 
 
 <section id="s11">
-  <div class="section-header">
-    <div class="section-number">11</div>
-    <h2 class="section-title display">Excluded Rows</h2>
-  </div>
-  <p class="section-lede">18 rows totalling ₹6.23L were excluded from this report. Of these, ₹5.94L belongs to FY2026-27 (proforma dated April 2026 onward) and ₹0.28L is the cancelled Maddies Ultratech entry.</p>
+  <div class="section-header"><div class="section-number">11</div><h2 class="section-title display">Payment Status</h2></div>
+  <p class="section-lede">86 of 99 FY25-26 campaigns are paid. The handful of Not-Paid rows are pipeline items awaiting vendor invoice or pending finance reconciliation.</p>
+
+  <table class="data-table" style="margin-bottom:32px;">
+    <thead><tr><th>Status</th><th class="num">Campaigns</th><th class="num">Spend</th><th class="num">Share</th></tr></thead>
+    <tbody><tr>
+      <td><strong>(blank)</strong></td>
+      <td class="num">11</td>
+      <td class="num">₹2,49,548</td>
+      <td class="num">5.8%</td>
+    </tr><tr>
+      <td><strong>Paid</strong></td>
+      <td class="num">86</td>
+      <td class="num">₹40,13,036</td>
+      <td class="num">92.6%</td>
+    </tr><tr>
+      <td><strong>Not Paid</strong></td>
+      <td class="num">2</td>
+      <td class="num">₹70,800</td>
+      <td class="num">1.6%</td>
+    </tr></tbody>
+  </table>
+
+  <div class="eyebrow" style="color:var(--ink-soft); margin-bottom:12px;">Not-Paid Rows (In-FY) · Finance Follow-Up</div>
+  <table class="data-table"><thead><tr><th>Award Show</th><th>Client</th><th>Campaign</th><th class="num">Amount</th><th>Result</th><th>Notes</th></tr></thead><tbody><tr>
+      <td><strong>Fevicol MR Case Study Advance</strong></td>
+      <td>—</td>
+      <td>—</td>
+      <td class="num">₹70,800</td>
+      <td><span class="badge badge-tba">N/A</span></td>
+      <td style="font-size:12px; color:var(--muted);">—</td>
+    </tr><tr>
+      <td><strong>Campaign AI Awards 2026</strong></td>
+      <td>Bridgestone</td>
+      <td>Onam Film</td>
+      <td class="num">₹0</td>
+      <td><span class="badge badge-tba">N/A</span></td>
+      <td style="font-size:12px; color:var(--muted);">—</td>
+    </tr></tbody></table>
+</section>
+
+
+<section id="s12">
+  <div class="section-header"><div class="section-number">12</div><h2 class="section-title display">Excluded Rows</h2></div>
+  <p class="section-lede">41 rows totalling ₹13.72L excluded from the FY25-26 view. ₹13.44L belongs to FY2026-27 (proforma dated Apr 2026 onward); ₹0.28L is the cancelled Maddies Ultratech entry.</p>
 
   <table class="data-table">
-    <thead>
-      <tr><th>Award Show</th><th>Client</th><th class="num">Amount</th><th>Reason for Exclusion</th></tr>
-    </thead>
+    <thead><tr><th>Award Show</th><th>Client</th><th class="num">Amount</th><th>Reason</th></tr></thead>
     <tbody><tr>
       <td><strong>Maddies Award 2025</strong></td>
       <td>Ultratech</td>
       <td class="num">₹28,320</td>
       <td style="color:var(--muted); font-size:12px;">Cancelled — Not Paid</td>
     </tr><tr>
+      <td><strong>ET Sharks Awards'26</strong></td>
+      <td>Mahindra Rise</td>
+      <td class="num">₹73,160</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Fevicol MR Case Study Full payment</strong></td>
+      <td>—</td>
+      <td class="num">₹59,000</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Adgully DIGIXX 2026</strong></td>
+      <td>—</td>
+      <td class="num">₹70,800</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
       <td><strong>Good Ad Matters Awards 2026</strong></td>
       <td>Ritebite Max Protein</td>
       <td class="num">₹10,620</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>e4m IDMA | 2026</strong></td>
+      <td>HDFC Ergo</td>
+      <td class="num">₹30,680</td>
       <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
     </tr><tr>
       <td><strong>ET Trendies Awards | 2026</strong></td>
@@ -1268,9 +2152,34 @@ Indraneel Gawde</div>
       <td class="num">₹53,100</td>
       <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
     </tr><tr>
+      <td><strong>MOM MOMMYs Awards | 2026</strong></td>
+      <td>Dabur Hajmola</td>
+      <td class="num">₹17,700</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>MOM MOMMYs Awards | 2026</strong></td>
+      <td>HDFC Ergo</td>
+      <td class="num">₹35,400</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
       <td><strong>ET Sharks Awards | 2026</strong></td>
       <td>Ritebite Max Protein</td>
       <td class="num">₹36,580</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>ET Sharks Awards | 2026</strong></td>
+      <td>HDFC Ergo</td>
+      <td class="num">₹36,580</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>ET Sharks Awards | 2026</strong></td>
+      <td>Enamor</td>
+      <td class="num">₹73,160</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>ET Sharks Awards | 2026</strong></td>
+      <td>Britannia Cakes</td>
+      <td class="num">₹0</td>
       <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
     </tr><tr>
       <td><strong>Gerety Awards | 2026</strong></td>
@@ -1313,65 +2222,137 @@ Indraneel Gawde</div>
       <td class="num">₹34,220</td>
       <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
     </tr><tr>
+      <td><strong>Kyoorius Awards | 2026</strong></td>
+      <td>Enamor</td>
+      <td class="num">₹59,000</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Kyoorius Awards | 2026</strong></td>
+      <td> Dabur Hajmola</td>
+      <td class="num">₹17,110</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Kyoorius Awards | 2026</strong></td>
+      <td>HDFC Ergo</td>
+      <td class="num">₹17,110</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Kyoorius Awards | 2026</strong></td>
+      <td>Torrent Electricals</td>
+      <td class="num">₹17,110</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Kyoorius Awards | 2026</strong></td>
+      <td>Ultratech</td>
+      <td class="num">₹51,330</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Kyoorius Awards | 2026</strong></td>
+      <td>Kotak811</td>
+      <td class="num">₹34,220</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
       <td><strong>e4m IDMA | 2026</strong></td>
       <td>Mahindra Rise</td>
       <td class="num">₹61,360</td>
       <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
     </tr><tr>
-      <td><strong>Rishabh Jain's Travel to Delhi(Flight)</strong></td>
+      <td><strong>Afaqs Marketers' Excellence Awards | 2026</strong></td>
+      <td>HDFC ERGO</td>
+      <td class="num">₹54,280</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Afaqs Marketers' Excellence Awards | 2026</strong></td>
+      <td>Tata Capital</td>
+      <td class="num">₹27,140</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Afaqs Marketers' Excellence Awards | 2026</strong></td>
+      <td>ACCA</td>
+      <td class="num">₹25,140</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Adgully DIGIXX Travel(Flight)</strong></td>
       <td>—</td>
       <td class="num">₹18,844</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Global Search Awards</strong></td>
+      <td>Ultratech</td>
+      <td class="num">₹0</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Goafest ABBYs Travel(Flight BOM to GOI)</strong></td>
+      <td>—</td>
+      <td class="num">₹12,931</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Goafest ABBYs Travel(Flight GOI to BOM)</strong></td>
+      <td>—</td>
+      <td class="num">₹10,735</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Goafest ABBYs Travel(Stay 1)</strong></td>
+      <td>—</td>
+      <td class="num">₹17,764</td>
+      <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
+    </tr><tr>
+      <td><strong>Goafest ABBYs Travel(Stay 2)</strong></td>
+      <td>—</td>
+      <td class="num">₹8,882</td>
       <td style="color:var(--muted); font-size:12px;">Out of FY (FY26-27)</td>
     </tr></tbody>
   </table>
 </section>
 
 
-<section id="s12">
-  <div class="section-header">
-    <div class="section-number">12</div>
-    <h2 class="section-title display">Observations &amp; Recommendations</h2>
-  </div>
-  <p class="section-lede">Five things the numbers actually say — and what to do about them before next year's budgeting cycle.</p>
+<section id="s13">
+  <div class="section-header"><div class="section-number">13</div><h2 class="section-title display">Observations &amp; Recommendations</h2></div>
+  <p class="section-lede">Seven things the numbers actually say — and what to act on before FY26-27 budgeting closes.</p>
 
   <div class="insight green">
-    <div class="insight-title">1 · The sheet-level win rate is materially understated</div>
-    <div class="insight-body">The top summary shows <strong>30.95%</strong>; the actual FY25-26 campaign win rate (excluding pending results) is <strong>41.03%</strong>. The cell appears to be a stale manual calculation. <strong>Recommendation:</strong> convert it to a live formula, and add both campaign-rate and category-rate as separate KPIs — they tell different stories to finance vs. creative leadership.</div>
+    <div class="insight-title">1 · The headline year is strong: 85 awards, 22 Golds, 7 Kyoorius Elephants</div>
+    <div class="insight-body">By any reasonable benchmark, FY25-26 was a high-recognition year. <strong>64 awards announced in FY25-26</strong> plus another <strong>21 in Apr-May 2026</strong> from this year's pipeline. Robin Hood Army's Pack One For Pintu (16 wins) and Britannia Prashant Croissant (16 wins) anchored the haul. Mahindra SheIsOnTheRise, Indriya, Dr Fixit Waterproofing, and Enamor Bodysync also contributed multiple medals.</div>
+  </div>
+
+  <div class="insight green">
+    <div class="insight-title">2 · Sheet's stated win rate (30.95%) remains stale</div>
+    <div class="insight-body">Actual FY25-26 campaign win rate is <strong>34.0%</strong> (17 of 50 decided), with 32 campaigns still TBA. Once the pipeline resolves, this number will move meaningfully. <strong>Recommendation:</strong> replace the static cell with a live formula tracking both campaign-rate and category-rate (separately, for finance vs. creative leadership).</div>
   </div>
 
   <div class="insight amber">
-    <div class="insight-title">2 · 32% of committed spend is still in the TBA pipeline</div>
-    <div class="insight-body">₹12.29L across 25 campaigns is awaiting results — most concentrated in Good Ad Matters (7 entries, ₹1.06L), SAMMIE 2026 (4 campaigns, ₹5.06L), ET Sharks'26, Gerety, ABBYs, Kyoorius 2026. <strong>Recommendation:</strong> set up a tracker to log results weekly once announcement cycles begin in Apr-Jun 2026; final FY25-26 performance won't be knowable until then.</div>
+    <div class="insight-title">3 · 32 campaigns and ₹13.83L still pending</div>
+    <div class="insight-body">The single biggest uncertainty in this report. SAMMIE 2026 (₹5L), Good Ad Matters (₹1L+), Cairns Crocodiles, Kyoorius 2026, ET Sharks 2026, MOM MOMMYs, ABBYs, Gerety — all awaiting results. Some early returns are already visible in the Apr-May 2026 Peoplebox rows. <strong>Recommendation:</strong> reconcile budget-sheet Result column with Peoplebox monthly as announcements come, so the FY25-26 win rate becomes finalised by Q2 FY26-27.</div>
   </div>
 
   <div class="insight">
-    <div class="insight-title">3 · Budget discipline is strong — ₹51.69L unspent</div>
-    <div class="insight-body">Only 42.6% of the ₹90L envelope was used. This is comfortable, but also raises the question of whether entries were too selective. For FY26-27 planning, consider whether the same budget should stand, or whether ₹60-65L is the realistic target range given the actual submission volume. <strong>Recommendation:</strong> rebase FY26-27 budget on actual category-entry trajectory (175 entries this year) rather than show-count.</div>
+    <div class="insight-title">4 · Budget discipline is healthy — ₹46.67L unspent</div>
+    <div class="insight-body">48.1% of ₹90L used. The sheet's stated ₹57.73L total includes FY26-27 entries (Apr 2026+ proforma) — those belong to next year's budget. <strong>Recommendation:</strong> separate the Long-Term sheet into clear FY tabs to avoid future cross-year confusion; rebase FY26-27 budget on actual category-entry trajectory (220 entries this year) rather than show count.</div>
   </div>
 
   <div class="insight">
-    <div class="insight-title">4 · Schbang-absorbed spend spans three distinct buckets — only two are strategic</div>
+    <div class="insight-title">5 · Schbang-absorbed spend has 4 buckets — only 3 are strategic</div>
     <div class="insight-body">
-      <strong>(a) People/talent recognition</strong> — Social Samosa 30u30 / 40u40, Agency Reporter 40u40, Cairns &amp; Hatchlings, Young Lions — ~₹1.5L, clearly employer-brand investment.<br>
-      <strong>(b) Craft &amp; design awards</strong> — Kyoorius Design Awards (Combined), Kyoorius Design Yatra (Happydent, Skybags) — agency craft showcase, defensible.<br>
-      <strong>(c) Travel</strong> — Design Yatra travel costs ₹4.86L, Rishabh Jain's Delhi flight — operational overhead.<br>
-      <strong>(d) Campaign-work bulk entries currently absorbed by Schbang</strong> — SAMMIE 2026 master entry (₹4.60L, 30 entries), Fevicol MR Case Study (₹94K), Cairns Crocodiles Britannia Treat (₹52K). <em>These are client-work submissions and worth reviewing whether they should be recharged or co-funded.</em> Bucket (d) alone is ~₹6L that could plausibly shift to client ledgers. <strong>Recommendation:</strong> in FY26-27 planning, separate "Schbang brand &amp; talent" budget from "Client-work awards" budget; require written client-side co-funding agreement before a campaign-work submission is Schbang-paid.
+      <strong>(a) People/talent recognition</strong> — Social Samosa 30u30 / 40u40, Agency Reporter, Cairns &amp; Hatchlings, Young Lions: employer-brand investment.<br>
+      <strong>(b) Craft &amp; design</strong> — Kyoorius Design Awards, Kyoorius Design Yatra: agency-craft showcase.<br>
+      <strong>(c) Travel</strong> — Design Yatra (₹4.86L), individual flights.<br>
+      <strong>(d) Campaign-work bulk entries</strong> — SAMMIE 2026 master (₹4.60L), Fevicol MR Case Study (₹94K), Cairns Crocodiles Britannia Treat (₹52K): client-work submissions currently absorbed by Schbang. <em>Bucket (d) ≈₹6L is the candidate for recharge or client co-funding.</em>
     </div>
   </div>
 
   <div class="insight green">
-    <div class="insight-title">5 · Adgully DIGIXX 2026 was the standout ROI play — across multiple client brands</div>
-    <div class="insight-body">₹3.54L bought 15 category entries returning 10 wins: <strong>6 Gold</strong> (Enamor Bodysync — Influencer Amplification &amp; Insight/Research; Mahindra SheIsOnTheRise — Creative Use of Tech; Fevicol "The Day Creativity Stopped Drying Up" — B2C; 4th Umpire — Consumer Engagement; Schbang — Agency of the Year Adgully's Choice), <strong>2 Silver</strong> (Dr. Fixit Waterproofing ka Baap x2), and <strong>2 Bronze</strong> (Enamor Bodysync — Experiential; Pack One for Pintu — Campaign Innovation). The cost was a pooled bulk buy under Schbang's books, but the recognition spans Enamor, Mahindra Rise, Fevicol, Dr Fixit, and agency-level. 3 of the 10 wins (from the "extra" row) have no vendor invoice yet — flag to finance so when the PI is raised, it's booked against the correct fiscal period and linked to the parent submission.</div>
+    <div class="insight-title">6 · Adgully DIGIXX 2026 was the single highest-ROI play</div>
+    <div class="insight-body">₹3.54L pooled buy returned 10 wins — <strong>6 Gold, 2 Silver, 2 Bronze</strong> — across Enamor Bodysync (3), Dr Fixit Waterproofing (2), Mahindra SheIsOnTheRise (1), Fevicol "The Day Creativity Stopped Drying Up" (1), Britannia 4th Umpire (1), Pack One for Pintu (1), and Agency of the Year Adgully's Choice for Schbang itself. ~₹35K cost per win — best in class. <strong>Recommendation:</strong> evaluate making this bulk-entry strategy standard for next FY.</div>
   </div>
 
   <div class="insight amber">
-    <div class="insight-title">6 · Data-hygiene quick wins on the sheet</div>
+    <div class="insight-title">7 · Data-hygiene quick wins on the budget sheet</div>
     <div class="insight-body">
-      (a) Fevicol MR Case Study is flagged "Not Paid" but was paid — update.<br>
-      (b) The Maddies Ultratech cancelled row still carries ₹28,320 in Schbang+Client splits while Fee is blank — zero both.<br>
-      (c) The win-rate cell is static and wrong.<br>
-      (d) "No Date" rows (travel, reimbursements, credit-card entries) would be easier to reconcile if they had at least the Tax Invoice date entered, even where Proforma doesn't apply.<br>
-      (e) Adgully DIGIXX child row (3 wins, no PI) should be linked to the parent via a shared reference ID for future reporting.
+      (a) Top-summary win rate (30.95%) is hardcoded and outdated — actual is 34.0%.<br>
+      (b) Some Won rows show Quantity=0 (e.g., Good Ad Matters Britannia Prashant, Cairns Crocodiles Britannia Treat) — update with actual award counts from Peoplebox.<br>
+      (c) Some new April 2026 entries (FY26-27) sit in this sheet — consider moving to a separate FY26-27 tab to keep totals clean.<br>
+      (d) "No Date" rows (travel, reimbursements) — at minimum log a Tax Invoice date for reconciliation.<br>
+      (e) Cross-reference Peoplebox wins to budget-sheet rows via a foreign key (e.g., Estimate Number) so reporting can join the two automatically next year.
     </div>
   </div>
 </section>
@@ -1379,10 +2360,10 @@ Indraneel Gawde</div>
 <div class="ornament">✦ ✦ ✦</div>
 
 <footer>
-  <span class="logo">Awards &middot; FY 2025&ndash;26</span>
-  <div>Generated from Awards_Expense_2025_-_2026_-_Long_Term_budget.csv · 76 campaigns in scope · 18 excluded</div>
-  <div style="margin-top:6px;">Filter: Proforma Invoice Date between 01-Apr-2025 and 31-Mar-2026 · Blank-proforma rows included where relevant · Cancelled &amp; FY26-27 rows excluded</div>
-  <div style="margin-top:6px;">Report prepared 21 April 2026 · For internal Schbang review</div>
+  <span class="logo">Awards · FY 2025–26</span>
+  <div>Generated from Awards_Expense_2025_-_2026_-_Long_Term_budget__1_.csv (99 in / 41 out) and Awards___Press_-_Source_Data__peoplebox__-__raw__-_Awards__2_.csv (85 wins)</div>
+  <div style="margin-top:6px;">Filter: Proforma Invoice Date between 01-Apr-2025 and 31-Mar-2026 · Blank-proforma rows included · Cancelled &amp; FY26-27 rows excluded</div>
+  <div style="margin-top:6px;">Report v2 · Prepared 11 June 2026 · For internal Schbang review</div>
 </footer>
 </div>
 </body>
